@@ -1,0 +1,3300 @@
+[
+    {
+        "id": "287773f0-155f-4bb0-9e9f-19d8b645f7c7",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Stupendous Widget",
+        "price": 593.42,
+        "image": "https://images.unsplash.com/photo-1610904329458-2512c4748c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOXx8U3VuZ2xhc3Nlc3xlbnwwfDB8fHwxNjk3MzY0MjUzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Qui unde sint aut aliquid recusandae incidunt. Eaque labore atque et natus quos error. Quibusdam voluptatibus qui id ut quibusdam. Incidunt possimus eius quos soluta laudantium eius eos.",
+        "manufacturer": "Mayer-Spinka",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "98e4e751-726f-4186-9522-c4cfa84f0d0c",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Extraordinary Tool",
+        "price": 647.09,
+        "image": "https://images.unsplash.com/photo-1597580838322-8c1930a37e7d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8Rm9vdHdlYXJ8ZW58MHwwfHx8MTY5NzM2NDI0MXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Qui quae non eum excepturi quae pariatur rem. Deleniti eaque id perspiciatis. Officiis quam architecto voluptatum nihil sapiente nihil iusto sed. Neque quos aliquam eum veritatis facere.",
+        "manufacturer": "Little, Kuhlman and Terry",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6900da36-b014-4745-8701-bbf7434e0053",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Remarkable Tool",
+        "price": 317.16,
+        "image": "https://images.unsplash.com/photo-1613206485381-b028e578e791?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMHx8VG9vbHN8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Expedita nesciunt velit tenetur. Et ut autem facere minus accusantium eos aut. Dolore voluptatem hic et maxime quis quas.",
+        "manufacturer": "Gutkowski Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5eb5b632-3e7e-4cfc-8b5a-b9785622b928",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Incredible Appliance",
+        "price": 1267.98,
+        "image": "https://images.unsplash.com/photo-1517620114540-4f6a4c43f8ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOXx8QmV2ZXJhZ2VzfGVufDB8MHx8fDE2OTczNjQyNTd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Corrupti exercitationem sit temporibus officiis quo voluptas hic. Voluptas impedit autem architecto dignissimos. Et consequatur a dolorem distinctio quae.",
+        "manufacturer": "Anderson and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9cf797d1-6624-4918-9ae7-edc210cce757",
+        "product_category_id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+        "name": "Exceptional Appliance",
+        "price": 89.38,
+        "image": "https://images.unsplash.com/photo-1596066190600-3af9aadaaea1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8VG95c3xlbnwwfDB8fHwxNjk3MzY0MjQ4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Illo nostrum quibusdam tenetur impedit velit. Omnis eum nostrum architecto et. Sit et consequatur expedita doloribus vel voluptatibus quo dolor.",
+        "manufacturer": "Cummings-Pagac",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+            "name": "Art and Crafts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b505f118-1200-40e8-a090-9edc22af9dfb",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Fantastic Apparatus",
+        "price": 1113.53,
+        "image": "https://images.unsplash.com/photo-1520420097861-e4959843b682?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw1fHxQYWludGluZ3xlbnwwfDB8fHwxNjk3MzY0MjY2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut cupiditate non accusantium et inventore est porro. Nihil ipsam voluptatem nobis odit mollitia. Est adipisci quia id molestiae ratione ullam.",
+        "manufacturer": "West LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "26fc3d07-64aa-4feb-9dea-21f65e9a2ceb",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Remarkable Object",
+        "price": 668.52,
+        "image": "https://images.unsplash.com/photo-1543294001-f7cd5d7fb516?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxKZXdlbHJ5fGVufDB8MHx8fDE2OTczNjQyNDF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Reiciendis atque et quidem ut omnis repellendus necessitatibus rerum. Itaque corrupti totam totam non error. Eos qui consequuntur quaerat accusamus et aut dolores. Corporis vel sint quos.",
+        "manufacturer": "Hackett-Miller",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ad0e8ae0-6f9a-4bec-ae6d-846ac7532205",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Splendid Mechanism",
+        "price": 64.52,
+        "image": "https://images.unsplash.com/photo-1532522750741-628fde798c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw2fHxTb2Z0d2FyZXxlbnwwfDB8fHwxNjk3MzY0MjY0fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia hic ut magni dolores. Fugiat eaque magni et est tempora. Qui voluptatibus molestiae quidem voluptatem qui quo. Ipsa consequatur alias laudantium quia eius. Eos nihil voluptas aliquid quibusdam.",
+        "manufacturer": "Durgan PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d3a541fe-e64e-4584-932a-c7a9ca6c7bac",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Super Widget",
+        "price": 953.91,
+        "image": "https://images.unsplash.com/photo-1571646034647-52e6ea84b28c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8Q29zbWV0aWNzfGVufDB8MHx8fDE2OTczNjQyNDJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Iste autem ipsum quis corrupti ducimus pariatur amet. Reiciendis temporibus nam quos aliquam quia quo nostrum. Eligendi optio accusantium accusantium at repellendus et modi.",
+        "manufacturer": "Conroy-Pacocha",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "fd567d05-0fdc-400a-8724-7959803eeb47",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Marvelous Doozy",
+        "price": 280.68,
+        "image": "https://images.unsplash.com/photo-1549834185-bd9f078a5dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxQYWludGluZ3xlbnwwfDB8fHwxNjk3MzY0MjY2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Impedit non reiciendis id praesentium non. Dolorum sapiente vero ipsum pariatur. Repellat atque voluptates ut numquam beatae nemo. Blanditiis provident necessitatibus non voluptatem.",
+        "manufacturer": "Yundt, Lindgren and Konopelski",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e3e8b546-a9c7-48da-87f2-9f4f93d000f9",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Ultra Machine",
+        "price": 785.61,
+        "image": "https://images.unsplash.com/photo-1588075438444-11018654f08d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8SGFpcmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI2MHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Consequatur unde nisi et eligendi ut saepe. Odit necessitatibus ut odit recusandae quod. Sint non consequatur consequatur rerum nesciunt quae. Et nihil eum amet earum.",
+        "manufacturer": "Schneider Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2998ae43-6ded-412a-b0cc-771f6b2646ae",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Unbelievable Implement",
+        "price": 992.81,
+        "image": "https://images.unsplash.com/photo-1586062129117-08db958ba215?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Doloribus quaerat occaecati nemo iste consectetur laudantium. Ipsa ratione iure labore itaque. Enim est labore accusamus reiciendis aut possimus. Voluptatibus sed nesciunt qui autem nostrum.",
+        "manufacturer": "Franecki, Skiles and Stark",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1c7cea45-77ac-4c51-a949-8ea304472490",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Awesome Engine",
+        "price": 684.17,
+        "image": "https://images.unsplash.com/photo-1567721971759-12402aedabf0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8U2tpbmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Labore eum cumque id impedit facilis rerum. Et sequi unde facilis delectus voluptates eveniet. Ea omnis delectus ea rerum sapiente sed. Reiciendis aliquam ea sint et.",
+        "manufacturer": "Klocko-Renner",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "121fc6f1-f36a-48fe-978d-ac871b4736ba",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Mega Doozy",
+        "price": 601.71,
+        "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8U29mdHdhcmV8ZW58MHwwfHx8MTY5NzM2NDI2NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ex magnam et consequatur quis vitae expedita. Et incidunt consequatur facilis commodi ea voluptate. Et aliquid voluptate tempora.",
+        "manufacturer": "Dooley and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9afa2e71-2356-4727-872c-962ed144d511",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Brilliant Apparatus",
+        "price": 901.68,
+        "image": "https://images.unsplash.com/photo-1454587399083-b11b22f48fb6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyN3x8U3RhdGlvbmVyeXxlbnwwfDB8fHwxNjk3MzY0MjU1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Deleniti suscipit nihil nostrum culpa iste numquam. Nam ab tempore aut blanditiis alias vitae. Dolore cupiditate repellat a explicabo similique blanditiis. Qui rem ut reiciendis ex culpa rerum placeat.",
+        "manufacturer": "Kub, Renner and Flatley",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "82da119f-cd84-4016-9dc0-b9be6814c170",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Brilliant Machine",
+        "price": 85.8,
+        "image": "https://images.unsplash.com/photo-1503789146722-cf137a3c0fea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8VG9vbHN8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Velit dolor laudantium minus nisi cum officia officia. Sed molestiae ea eligendi. Quo voluptates odit repellat ut. Consequatur officiis quis deserunt est nihil eaque provident.",
+        "manufacturer": "Strosin Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6ddbc67f-7e3c-462e-9580-5d38ee17536a",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Exceptional Utensil",
+        "price": 1222.69,
+        "image": "https://images.unsplash.com/photo-1560130055-e3306e04884b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxNYWtldXB8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Repellat consequatur quis provident ab. Nulla cum sunt beatae quis. Placeat magni suscipit doloremque aperiam. Labore ut praesentium molestiae sint est.",
+        "manufacturer": "Nolan Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6739e228-7b82-4857-8f44-add0cd1a072a",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Splendid Implement",
+        "price": 1250.53,
+        "image": "https://images.unsplash.com/photo-1497864149936-d3163f0c0f4b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxTdGF0aW9uZXJ5fGVufDB8MHx8fDE2OTczNjQyNTV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut cum ut beatae amet. Reiciendis aut in tempore. Dicta debitis aut vel incidunt corrupti qui vel sit. Distinctio animi odit distinctio nisi nostrum.",
+        "manufacturer": "Herman Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c3681b92-c0a9-4aff-8faf-13e752ab6834",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Exquisite Device",
+        "price": 270.93,
+        "image": "https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxDYW1lcmF8ZW58MHwwfHx8MTY5NzM2NDI0Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut ducimus eum ut ratione quia voluptates. Hic enim esse similique quo tenetur beatae at.",
+        "manufacturer": "Treutel, Simonis and Yost",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "0328bd69-bd0f-4f7d-90ec-b694ec5e1c46",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Brilliant Device",
+        "price": 1080.84,
+        "image": "https://images.unsplash.com/photo-1629224316810-9d8805b95e76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyN3x8SmV3ZWxyeXxlbnwwfDB8fHwxNjk3MzY0MjQxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptas blanditiis quo omnis asperiores ut nemo molestiae. Eum totam deleniti officia ipsa culpa. Maiores dolorem aut totam quas et officiis autem et. Esse praesentium rem rerum officiis veniam delectus.",
+        "manufacturer": "Medhurst and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f3a71c3f-c806-43ca-b050-26ea368df8cd",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Mega Apparatus",
+        "price": 100.94,
+        "image": "https://images.unsplash.com/photo-1609177336889-4e69aa3b1ff6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8U21hcnRwaG9uZXxlbnwwfDB8fHwxNjk3MzY0MjQ1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Asperiores quibusdam nostrum nulla sed omnis rem. Rerum eaque sit quo numquam explicabo. Ea porro facilis modi modi assumenda.",
+        "manufacturer": "Weber-Labadie",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "80073e84-0504-4aed-aeaa-2828b769a40e",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Exceptional Object",
+        "price": 387.76,
+        "image": "https://images.unsplash.com/photo-1625865019554-220ea80ea813?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxCZXZlcmFnZXN8ZW58MHwwfHx8MTY5NzM2NDI1N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptas dolor aut assumenda quisquam qui in. Odit facilis vero non sint excepturi ipsam aspernatur cupiditate. Suscipit qui sunt quibusdam architecto. Ducimus dolorem a voluptatem aut adipisci.",
+        "manufacturer": "Johns PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b9905976-08ba-443c-98d3-f323058fc0b1",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Mega Engine",
+        "price": 764.3,
+        "image": "https://images.unsplash.com/photo-1509023916490-b91305c54674?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8Q3JhZnRzfGVufDB8MHx8fDE2OTczNjQyNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Cum non enim dicta voluptas. Autem vitae reiciendis hic inventore non et.",
+        "manufacturer": "Waters LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4eb81d55-7a1b-4418-a13f-53cbb8984d88",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Majestic Gadget",
+        "price": 238.49,
+        "image": "https://images.unsplash.com/photo-1582994254571-52c62d96ebab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNXx8Q2FtZXJhfGVufDB8MHx8fDE2OTczNjQyNDZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Perspiciatis consequatur odio velit sit et dolores accusantium. Similique sapiente iste nihil deleniti error dolorem. Fugiat suscipit consequatur quasi nisi.",
+        "manufacturer": "McClure-Adams",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6ffbedc6-df21-4571-b4e5-d705b2f17380",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Unbelievable Apparatus",
+        "price": 810.44,
+        "image": "https://images.unsplash.com/photo-1619410283995-43d9134e7656?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8U29mdHdhcmV8ZW58MHwwfHx8MTY5NzM2NDI2NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ut ut aut corporis qui perspiciatis culpa deserunt. Tempore voluptate animi nesciunt quaerat occaecati enim.",
+        "manufacturer": "Rohan PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6fedb8f5-9f6c-40ee-a84a-da251ccc57ba",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Amazing Object",
+        "price": 152.79,
+        "image": "https://images.unsplash.com/photo-1497990571654-77aa8ec36038?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMnx8UGxhbnRzfGVufDB8MHx8fDE2OTczNTc1NjV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Qui aut et quo doloremque quia repellendus. Dolorem quidem facilis quas provident et labore excepturi. Accusamus ut temporibus expedita. Quidem quos eos provident facere architecto non quo.",
+        "manufacturer": "Mraz-Sipes",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5830b973-65cf-4939-bfe8-0e4cab885ac5",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Exquisite Gadget",
+        "price": 484.89,
+        "image": "https://images.unsplash.com/photo-1491841573634-28140fc7ced7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8Qm9va3N8ZW58MHwwfHx8MTY5NzM2NDI0N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aliquid voluptatum ducimus velit. Atque laborum laboriosam qui eos incidunt. Amet debitis saepe voluptas quis ut aut.",
+        "manufacturer": "Harris-Volkman",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5c5fadf1-b8b4-40ac-bb5f-8fe220b9eff8",
+        "product_category_id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+        "name": "Stupendous Tool",
+        "price": 485.14,
+        "image": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw2fHxGdXJuaXR1cmV8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est nemo magni natus velit. Magni eius optio hic dicta non et quasi. Accusamus molestiae nobis aperiam recusandae doloribus doloribus. Officia occaecati culpa officiis ex dignissimos dicta. Blanditiis et vero quas.",
+        "manufacturer": "Ritchie-Tremblay",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+            "name": "Art and Crafts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "43520d1d-1445-40fe-8c89-e13d734f7ed5",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Amazing Contraption",
+        "price": 422.98,
+        "image": "https://images.unsplash.com/photo-1612619732485-1ae018b63c55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8U3RhdGlvbmVyeXxlbnwwfDB8fHwxNjk3MzY0MjU1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Laboriosam eum labore sit amet maxime enim. Et alias molestiae dolorem praesentium voluptatem excepturi et dolores.",
+        "manufacturer": "Gerhold, Price and Monahan",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "872e99eb-dd3d-4fa4-9bed-7533b76e4ef0",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Majestic Contraption",
+        "price": 1213.73,
+        "image": "https://images.unsplash.com/photo-1565087918595-8c2af193ecbc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8Q2FtZXJhfGVufDB8MHx8fDE2OTczNjQyNDZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Velit deserunt occaecati qui accusantium omnis veniam rerum sint. Eius ea non qui molestiae. Repellendus natus voluptates natus rem tempore. Autem omnis iusto consequatur.",
+        "manufacturer": "McGlynn, Ernser and Padberg",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ebf10794-9d8b-4812-b22c-5550df027faa",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Mega Thingamajig",
+        "price": 656.43,
+        "image": "https://images.unsplash.com/photo-1634497885778-152eb6fd543d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8RnVybml0dXJlfGVufDB8MHx8fDE2OTczNjQyMzl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quo dolores cupiditate consectetur qui. Culpa voluptas deleniti architecto incidunt incidunt itaque sint. Aut ut est sapiente vitae. Officiis qui omnis quo fugiat illo iste.",
+        "manufacturer": "White-Jast",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "aca8a61e-764f-482d-95de-fa6b4c58591d",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Mega Object",
+        "price": 399.96,
+        "image": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNHx8Q29zbWV0aWNzfGVufDB8MHx8fDE2OTczNjQyNDJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolorem ut nihil non. Consectetur suscipit nulla quo qui et accusantium. Dicta et soluta vero quia.",
+        "manufacturer": "Balistreri, Stokes and Connelly",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2c5331ef-aca9-42bf-8fdf-c43cf7fa4686",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Remarkable Apparatus",
+        "price": 54.51,
+        "image": "https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8QmlrZXN8ZW58MHwwfHx8MTY5NzM2NDI2Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Libero odit minima illum architecto dolorem. Tempore saepe fuga qui ducimus qui quisquam. Voluptatem quia enim ex.",
+        "manufacturer": "Corwin-Gaylord",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "19d58a33-0932-4420-b57a-b31217fbc808",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Marvelous Doodad",
+        "price": 1094.39,
+        "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMXx8R2FkZ2V0c3xlbnwwfDB8fHwxNjk3MzY0MjQzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Vero et animi modi accusamus. Beatae sit asperiores nostrum non eaque fugit. Molestiae corrupti odio soluta quis. Minus sapiente et qui quasi quos sapiente.",
+        "manufacturer": "McKenzie Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "926711cc-2e56-493f-b075-0ac480562d3b",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Wonderful Instrument",
+        "price": 1094,
+        "image": "https://images.unsplash.com/photo-1575201647632-45fae95c9ce4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8SGFuZGJhZ3xlbnwwfDB8fHwxNjk3MzY0MjUwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Enim consequatur pariatur aut fuga sed et. Asperiores quas eligendi ullam alias laboriosam dolorum illo modi. Voluptas qui quo aut officia sit nobis placeat.",
+        "manufacturer": "Heidenreich Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "144c1123-c8b4-4bde-babf-a8d5dc64a354",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Stupendous Doozy",
+        "price": 1225.87,
+        "image": "https://images.unsplash.com/photo-1485211177140-aa3b17a0c7b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8U3BlYWtlcnxlbnwwfDB8fHwxNjk3MzY0MjUxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Perspiciatis tenetur dicta rem rerum nobis omnis est. Facere ea sit hic voluptatum molestiae itaque quidem. Omnis consequatur eius quidem quam velit impedit quam.",
+        "manufacturer": "Mitchell Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "753c441a-5398-42ae-9b43-d9d89d037a4b",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Extraordinary Doozy",
+        "price": 537.97,
+        "image": "https://images.unsplash.com/photo-1589642380614-4a8c2147b857?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8U3VuZ2xhc3Nlc3xlbnwwfDB8fHwxNjk3MzY0MjUzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut dolorem rerum quam ipsam excepturi voluptates eaque. Non animi veritatis vero vitae.",
+        "manufacturer": "Kulas PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "77ad0b59-cc8c-4964-b9dd-e68a698b833b",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Exceptional Contraption",
+        "price": 615.13,
+        "image": "https://images.unsplash.com/photo-1618863099278-75222d755814?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxM3x8QXV0b21vYmlsZXxlbnwwfDB8fHwxNjk3MzY0MjQ5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Recusandae reiciendis soluta fuga error aperiam. Nostrum facilis est est deleniti dolor nisi consequuntur.",
+        "manufacturer": "Glover, Heaney and Bergstrom",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "34b8f3a2-e500-4bd9-be78-8c7c2fa6dedf",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Remarkable Doodad",
+        "price": 757.94,
+        "image": "https://images.unsplash.com/photo-1567192839316-545da45fff85?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8QXV0b21vYmlsZXxlbnwwfDB8fHwxNjk3MzY0MjQ5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Corporis necessitatibus tempora mollitia voluptas est magnam sit. Officiis quasi perspiciatis perspiciatis. Quos doloribus et molestiae eos illo. Esse itaque quo quibusdam dolor et repellat asperiores.",
+        "manufacturer": "Medhurst, Hessel and Grant",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d5e5db46-0c61-4cd0-bd0c-fd5cbef743c6",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Stupendous Widget",
+        "price": 424.35,
+        "image": "https://images.unsplash.com/photo-1536924940846-227afb31e2a5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyfHxBcnR8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Minus ipsum optio aut enim est id numquam id. Et quibusdam fugiat quis.",
+        "manufacturer": "Lynch, Leuschke and Weimann",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5036d5e7-eb57-4fe9-b9cc-bfff28224995",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Exquisite Appliance",
+        "price": 766.81,
+        "image": "https://images.unsplash.com/photo-1609081219090-a6d81d3085bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNXx8SGVhZHBob25lc3xlbnwwfDB8fHwxNjk3MzY0MjUxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Velit consequatur ea quae ut earum. Voluptates reiciendis magni adipisci eius aliquid non. Ullam corporis et dolores laborum quo maxime laboriosam magnam. Et rem modi nihil et qui numquam aut.",
+        "manufacturer": "Turcotte-Shields",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "703797a5-95d4-4f67-b518-17d01d6e8b0f",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Ultra Gizmo",
+        "price": 1063.7,
+        "image": "https://images.unsplash.com/photo-1645567454790-6529ae789595?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8SG9tZURlY29yfGVufDB8MHx8fDE2OTczNjQyNTZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia numquam voluptate rem eos. A distinctio ut sint quas consectetur occaecati dolorum. Blanditiis fugit est error consectetur non. Aut sit quo qui in modi porro odit.",
+        "manufacturer": "Beer-Gibson",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "76a6db64-e643-4790-bfd6-cd962475df68",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Mega Whatsit",
+        "price": 301.69,
+        "image": "https://images.unsplash.com/photo-1516707471165-777029111409?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8Q3JhZnRzfGVufDB8MHx8fDE2OTczNjQyNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Possimus similique corrupti eos voluptas maiores perferendis. Quos at animi tempora id esse qui pariatur. Dolor nisi quam aut culpa est. Odio saepe laudantium est perspiciatis eum eum.",
+        "manufacturer": "Mayer, Predovic and Ruecker",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "fb43a49c-66ee-4150-a9a8-a29b490d8289",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Super Engine",
+        "price": 651.19,
+        "image": "https://images.unsplash.com/photo-1511415932124-42efedd2eacf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOXx8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Explicabo maiores delectus saepe doloremque. Omnis numquam nesciunt qui accusantium sed. Aliquid iure unde quibusdam est tenetur ab officia.",
+        "manufacturer": "Mueller PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "dd45d7af-f7c1-4d45-a60a-b1a0addece44",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Marvelous Instrument",
+        "price": 741.43,
+        "image": "https://images.unsplash.com/photo-1497556140430-9ac2d3056f3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8Q2FuZGxlc3xlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est et est dignissimos vitae. Tenetur molestias aut possimus sit quia ipsam id. Laudantium ipsum cumque ipsa et. Inventore quos et vel ducimus mollitia enim ex.",
+        "manufacturer": "Von, Barton and Hessel",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f9543549-c92c-446e-8001-e6230ddc4575",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Exceptional Artifact",
+        "price": 1156.29,
+        "image": "https://images.unsplash.com/photo-1600671995471-652fdab22303?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8SGFpcmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI2MHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sapiente voluptatem quisquam fuga adipisci nam. Vel illum sit sit blanditiis similique iusto maiores sed. Veniam consequatur ea distinctio et. Et odit vero corporis quia mollitia nulla.",
+        "manufacturer": "Bednar LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d0d366a2-3121-48ad-b1eb-8273143c36a7",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Ultra Object",
+        "price": 291.2,
+        "image": "https://images.unsplash.com/photo-1529060532150-a0c935a6d6e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNXx8V2luZXxlbnwwfDB8fHwxNjk3MzY0MjY3fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolor nam sapiente accusantium omnis similique et temporibus. Suscipit vel cupiditate ut corporis culpa cum. Qui pariatur aut voluptatibus aut voluptas. Quos odio voluptate totam aperiam eum nostrum.",
+        "manufacturer": "Jast-Blick",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f077ac45-deaf-495d-9f6c-4281643d8da0",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Amazing Widget",
+        "price": 1290.04,
+        "image": "https://images.unsplash.com/photo-1501516069922-a9982bd6f3bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxUb29sc3xlbnwwfDB8fHwxNjk3MzY0MjU0fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nihil et voluptates explicabo dolorem optio qui consequatur. Temporibus omnis autem consequatur voluptas. Consequatur soluta esse sint.",
+        "manufacturer": "Rath-Johns",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "bca8c2d7-80e0-4f50-883e-f06b94ccbd96",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Exquisite Artifact",
+        "price": 1219.65,
+        "image": "https://images.unsplash.com/photo-1562259949-e8e7689d7828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNXx8UGFpbnRpbmd8ZW58MHwwfHx8MTY5NzM2NDI2Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Omnis expedita et qui aspernatur et recusandae. Recusandae perspiciatis est excepturi excepturi odio ipsam. Quasi dolores sit praesentium.",
+        "manufacturer": "Lynch-Rosenbaum",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e6a66cfb-14d0-4216-a11e-2269a2632fbe",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Wonderful Implement",
+        "price": 773.93,
+        "image": "https://images.unsplash.com/photo-1543857261-f71238eb4188?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8UGVyZnVtZXxlbnwwfDB8fHwxNjk3MzY0MjUyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia vel autem cum quo autem dolor. Sit necessitatibus aspernatur sed voluptas qui natus optio esse. Nobis sapiente minima architecto.",
+        "manufacturer": "Gutmann, Lowe and Grady",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "56b8a2d9-b3c0-4f69-98b0-203239e0b3f0",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Outstanding Implement",
+        "price": 572.74,
+        "image": "https://images.unsplash.com/photo-1622947030168-e569240f7fb8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxIYWlyY2FyZXxlbnwwfDB8fHwxNjk3MzY0MjYwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut modi consequatur voluptas consequuntur et. Corrupti dolores et nostrum necessitatibus quis similique eveniet.",
+        "manufacturer": "Kub, Corwin and Hartmann",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "dc06c90c-9152-46cd-bca7-0ea111cffbde",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Brilliant Mechanism",
+        "price": 443.34,
+        "image": "https://images.unsplash.com/photo-1534533983688-c7b8e13fd3b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxPcmdhbmljfGVufDB8MHx8fDE2OTczNjQyNzB8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut iure nihil est blanditiis. Repudiandae et incidunt minus quia laudantium est. Consequatur quam voluptatem debitis porro labore quam. Ut reiciendis odit et sit.",
+        "manufacturer": "Dooley-Marvin",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d55f2faa-f21a-4217-8121-d2c0418ed26f",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Amazing Artifact",
+        "price": 330.14,
+        "image": "https://images.unsplash.com/photo-1503428593586-e225b39bddfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8U3BlYWtlcnxlbnwwfDB8fHwxNjk3MzY0MjUxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Autem eum dolores voluptas ipsam nobis. Consequuntur sint neque rerum eius quos placeat autem.",
+        "manufacturer": "Orn Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "0e155a03-c3f2-4a5d-9e80-37ba9f4283ce",
+        "product_category_id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+        "name": "Stupendous Gizmo",
+        "price": 1174.82,
+        "image": "https://images.unsplash.com/photo-1567361808960-dec9cb578182?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxUb29sc3xlbnwwfDB8fHwxNjk3MzY0MjU0fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quis quia perferendis voluptatem ab. Quos necessitatibus aut eligendi sed. Fugit rerum non est veritatis. Itaque optio earum quibusdam in eligendi ut corrupti.",
+        "manufacturer": "Zboncak and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+            "name": "Art and Crafts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "eee95358-9fcb-4ad2-b711-81eb276a36b7",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Exquisite Tool",
+        "price": 511.23,
+        "image": "https://images.unsplash.com/photo-1532186773960-85649e5cb70b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMnx8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Consequatur corporis similique facilis pariatur atque exercitationem. Eligendi voluptatibus qui non cupiditate ipsam consequatur eum.",
+        "manufacturer": "Blick PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "436e0750-33ed-4ba8-bbff-18fdf7bb805a",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Majestic Tool",
+        "price": 229.53,
+        "image": "https://images.unsplash.com/photo-1588444968576-f8fe92ce56fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8SmV3ZWxyeXxlbnwwfDB8fHwxNjk3MzY0MjQxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est quia quasi officia iure qui rem. Est ratione dolores nemo veniam in aut reprehenderit. Similique nam quibusdam placeat neque vel officia. Vel neque recusandae qui iusto enim deleniti.",
+        "manufacturer": "Hane Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2cdf0f12-9b1b-4728-a3d3-f3b1d3d85957",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Amazing Apparatus",
+        "price": 148.63,
+        "image": "https://images.unsplash.com/photo-1575909812264-6902b55846ad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8TGFwdG9wfGVufDB8MHx8fDE2OTczNjQyNDR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Molestiae et sed voluptates accusamus dolores labore et. Voluptas sint consequuntur distinctio laudantium voluptates et. Eaque iure ratione minima officia ratione aut eligendi.",
+        "manufacturer": "Emmerich-Little",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e54beb00-e743-4f6e-b392-69f489fd1b6f",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Awesome Tool",
+        "price": 507.38,
+        "image": "https://images.unsplash.com/photo-1620799139652-715e4d5b232d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8QXBwYXJlbHxlbnwwfDB8fHwxNjk3MzY0MjQwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Saepe exercitationem voluptatem optio et maxime facere. Possimus deleniti aut eligendi iure architecto iusto eligendi. Temporibus provident debitis vel dolores perspiciatis libero.",
+        "manufacturer": "Bauch Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4ea032b5-dcff-4c6c-b222-fc2d77c9c988",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Awesome Utensil",
+        "price": 212.39,
+        "image": "https://images.unsplash.com/photo-1516128043650-037fbdbd0b6e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzMHx8QWxjb2hvbHxlbnwwfDB8fHwxNjk3MzY0MjY5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sint sit atque consequatur aut. Rerum vel consequatur et unde ea. Quam reprehenderit eum rem quam expedita qui.",
+        "manufacturer": "Grady and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "65b96e0d-e6c8-4338-90cf-6145b8c92798",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Marvelous Appliance",
+        "price": 256.74,
+        "image": "https://images.unsplash.com/photo-1610429559733-a222e865f34a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8T3JnYW5pY3xlbnwwfDB8fHwxNjk3MzY0MjcwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut atque aut eveniet ratione. Autem expedita at consequatur qui dolorum. Repellendus quia totam mollitia ut consequatur est.",
+        "manufacturer": "Goldner-Cummings",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "45bbea04-7f85-4d99-8cc9-9b3edb9ee30d",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Unbelievable Machine",
+        "price": 218.41,
+        "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMHx8Rm9vZHxlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolorem fugit repellat explicabo exercitationem veniam. Voluptatem adipisci omnis quo sapiente quia facere. Odio beatae sequi voluptatibus.",
+        "manufacturer": "Mitchell and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "bec23949-4e4d-4f1a-91a7-40e7c43248f4",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Stupendous Contraption",
+        "price": 681.87,
+        "image": "https://images.unsplash.com/photo-1525253013412-55c1a69a5738?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxM3x8UGV0c3xlbnwwfDB8fHwxNjk3MzY0MjU4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia est sunt id aliquid natus. Explicabo sint enim possimus officiis omnis. Omnis alias perspiciatis voluptas enim. Ipsam iusto reiciendis hic odit.",
+        "manufacturer": "O'Keefe Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f1564c42-82da-417d-ba61-92fdcc5527f3",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Outstanding Artifact",
+        "price": 681.94,
+        "image": "https://images.unsplash.com/photo-1517697471339-4aa32003c11a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxBcnR8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut illum corporis error quis exercitationem. Dignissimos qui quo cupiditate omnis animi ad natus. Assumenda modi libero enim neque rerum.",
+        "manufacturer": "Collins, Franecki and Ruecker",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b885157a-da23-44dc-8f25-ee00e2f1dd4e",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Extraordinary Utensil",
+        "price": 193.12,
+        "image": "https://images.unsplash.com/photo-1583119912267-cc97c911e416?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8QXJ0fGVufDB8MHx8fDE2OTczNjQyNTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Officia ad iste est. Dolores in qui possimus ipsa itaque. Adipisci voluptatem ut dolores deserunt non mollitia itaque. Facere tenetur dicta quasi amet et repellat.",
+        "manufacturer": "Smitham-Abbott",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2ac46632-4581-46a5-87b7-8582df78b2c2",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Wonderful Artifact",
+        "price": 368.84,
+        "image": "https://images.unsplash.com/photo-1554322662-5b660295377d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxPdXRkb29yfGVufDB8MHx8fDE2OTczNjQyNTZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Incidunt et quia sunt ab est iure. Officiis molestias magni sequi facere dolores vitae iure sequi. Dolor aliquid eius nihil eos. Accusamus maiores debitis consequatur adipisci consectetur.",
+        "manufacturer": "Heathcote Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6ed3a101-4b72-4a2e-9c5d-3e5930aa6457",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Fantastic Contraption",
+        "price": 125.4,
+        "image": "https://images.unsplash.com/photo-1541420937988-702d78cb9fa1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8T3V0ZG9vcnxlbnwwfDB8fHwxNjk3MzY0MjU2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptas et placeat est. Quo molestiae aut quis. Sapiente voluptas cupiditate magni labore quae quia dolores enim.",
+        "manufacturer": "Sawayn Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "a26390dc-3ae3-4be6-b645-b32f629484e0",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Wonderful Object",
+        "price": 50.24,
+        "image": "https://images.unsplash.com/photo-1459908676235-d5f02a50184b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8QXJ0fGVufDB8MHx8fDE2OTczNjQyNTl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quas sed velit sequi laudantium eum. Possimus temporibus quo nihil beatae et aut tenetur. Qui quae blanditiis qui unde suscipit repellendus.",
+        "manufacturer": "Von, Hodkiewicz and Grant",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ca7d5a73-62d4-4ace-8957-92cff639fa10",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Outstanding Gadget",
+        "price": 257.92,
+        "image": "https://images.unsplash.com/photo-1483721310020-03333e577078?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNHx8Rml0bmVzc3xlbnwwfDB8fHwxNjk3MzY0MjYxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Vero quod reprehenderit necessitatibus rerum corporis molestiae reiciendis. Doloribus minima voluptatem quae tempora. Id consequatur aut esse.",
+        "manufacturer": "Hermann-Welch",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2360eaba-5762-414b-b828-c83ea4d8a5d5",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Fantastic Object",
+        "price": 1190.3,
+        "image": "https://images.unsplash.com/photo-1453728013993-6d66e9c9123a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyN3x8Q2FtZXJhfGVufDB8MHx8fDE2OTczNjQyNDZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Minima culpa iusto vitae hic. Nihil provident est qui assumenda deleniti tempora magni. Quia ut velit nam unde rerum. Ipsam voluptatum voluptatem voluptatum nihil.",
+        "manufacturer": "Cummings LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c29f646d-2eec-4df5-8e0f-a5ab2371d0c0",
+        "product_category_id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+        "name": "Outstanding Gadget",
+        "price": 651.83,
+        "image": "https://images.unsplash.com/photo-1624454002302-36b824d7bd0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8Q29zbWV0aWNzfGVufDB8MHx8fDE2OTczNjQyNDJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Iste ea alias ut. Non est voluptatem earum eligendi et illum quisquam. Ea officia eligendi illum quibusdam.",
+        "manufacturer": "Predovic, Lebsack and Bergstrom",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+            "name": "Art and Crafts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "7732cb8e-eb69-4fa0-9151-2c7847fb20fe",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Incredible Gadget",
+        "price": 1154.11,
+        "image": "https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyN3x8UGFpbnRpbmd8ZW58MHwwfHx8MTY5NzM2NDI2Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Corporis iste cumque alias quo vero possimus explicabo. Non sit ducimus amet delectus. Magni est expedita praesentium iste blanditiis harum.",
+        "manufacturer": "Bruen LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b00bdefe-d152-4ab8-80fb-306331991eab",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Ultra Gadget",
+        "price": 600.21,
+        "image": "https://images.unsplash.com/photo-1581591524425-c7e0978865fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw2fHxDYW1lcmF8ZW58MHwwfHx8MTY5NzM2NDI0Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Porro pariatur reprehenderit qui consectetur eum officia. Necessitatibus dolorum doloremque rerum dolorum dolor dolorem quaerat. Dolores dicta nulla consequatur soluta ea accusamus blanditiis. Est assumenda a consequatur voluptas. Enim laudantium perspiciatis explicabo dolorem.",
+        "manufacturer": "Volkman, Purdy and Marquardt",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2ac7fe90-882d-4654-9171-751829914276",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Amazing Contraption",
+        "price": 1049.87,
+        "image": "https://images.unsplash.com/photo-1537401845705-1a04003a2973?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8UGxhbnRzfGVufDB8MHx8fDE2OTczNTc1NjV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolorem iure deleniti aut enim nam sed. Consectetur quos iusto ad earum. Expedita qui perspiciatis ipsa quidem. Non aspernatur alias perferendis voluptas officiis natus.",
+        "manufacturer": "Lind Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "8008b6bd-2171-4441-8d79-14e16f24fb6c",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Remarkable Doozy",
+        "price": 1104.34,
+        "image": "https://images.unsplash.com/photo-1515687652280-bf0bb698562a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8R2FtZXN8ZW58MHwwfHx8MTY5NzM2NDI2M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quos et assumenda vitae vel accusamus odio voluptatem qui. Dolorum assumenda repellendus modi similique quia aut repellat. Corrupti voluptatum deserunt et deserunt. Id distinctio laborum ad fuga.",
+        "manufacturer": "Veum Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ce70d2c4-0e87-4419-bcd2-096dba837cff",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Spectacular Contraption",
+        "price": 1229.48,
+        "image": "https://images.unsplash.com/photo-1526738549149-8e07eca6c147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw2fHxHYWRnZXRzfGVufDB8MHx8fDE2OTczNjQyNDN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Consequatur aspernatur nisi ducimus quaerat deleniti. Laborum rerum tempore earum voluptas esse. Culpa illo nesciunt repellat nihil asperiores est.",
+        "manufacturer": "Collins-Paucek",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "51030736-0ca4-4354-bdfc-86cad4774284",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Unbelievable Instrument",
+        "price": 1225.36,
+        "image": "https://images.unsplash.com/photo-1619346270223-c137f4052523?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8V2F0Y2h8ZW58MHwwfHx8MTY5NzM2NDI0N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nihil quia omnis et molestias velit tenetur eos. Enim nulla illo cupiditate sit dolor eum. In a quia et incidunt. Et consequatur et perspiciatis rerum pariatur adipisci.",
+        "manufacturer": "Hagenes-Sauer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d95d0dc1-df80-4990-844c-6acf4bbd2c7d",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Incredible Contraption",
+        "price": 1044.81,
+        "image": "https://images.unsplash.com/photo-1602607202679-d4a5e8d2b524?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8Q2FuZGxlc3xlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Id dicta et quae beatae. Iusto culpa nihil nostrum amet assumenda. Vel doloremque mollitia id quo. Ipsam molestiae facilis accusamus fuga adipisci ratione.",
+        "manufacturer": "Zemlak, Conn and Mohr",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "da17d8e5-67ca-4abe-98b3-35f105c3bcb4",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Extraordinary Tool",
+        "price": 722.29,
+        "image": "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxIZWFkcGhvbmVzfGVufDB8MHx8fDE2OTczNjQyNTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quam quis occaecati dicta voluptas iure eveniet. Ex architecto quia id dolorum ut repudiandae aut. Cumque nihil voluptas voluptatum error culpa et corrupti. Non totam velit culpa.",
+        "manufacturer": "Metz-Parisian",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "44793f50-469d-41c8-8e94-3fe4ac563fad",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Amazing Appliance",
+        "price": 519.68,
+        "image": "https://images.unsplash.com/photo-1584382213725-57fd7b14b424?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyN3x8Q2hvY29sYXRlc3xlbnwwfDB8fHwxNjk3MzY0MjcwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ut autem non sapiente omnis quas qui ut. Occaecati qui officia harum culpa minus nulla et. Officia animi fuga fugit adipisci. Sed quam in enim molestiae.",
+        "manufacturer": "Mohr, Bruen and Zboncak",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "bcfa36bd-4107-4aab-b701-4ded4a7f46b8",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Mega Object",
+        "price": 1074.06,
+        "image": "https://images.unsplash.com/photo-1582571352032-448f7928eca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNXx8VG95c3xlbnwwfDB8fHwxNjk3MzY0MjQ4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nemo qui ut voluptates ut assumenda error sequi. Adipisci sapiente inventore quam dicta voluptates. Magni necessitatibus soluta autem sed quisquam nemo. Natus repellendus repellat aut magni at.",
+        "manufacturer": "Cummerata Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c92297c4-8d5d-49a1-8cb3-3c36bcb09af0",
+        "product_category_id": "53a0ff81-1234-4092-863d-772c7becad82",
+        "name": "Remarkable Apparatus",
+        "price": 1079.69,
+        "image": "https://images.unsplash.com/photo-1580658001207-ccd9b884191c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8V2F0Y2h8ZW58MHwwfHx8MTY5NzM2NDI0Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Temporibus eveniet necessitatibus alias ad. Ipsam sit sint non cumque laudantium voluptas. Saepe soluta voluptatem rerum ullam neque nulla. Blanditiis exercitationem totam et ut sed.",
+        "manufacturer": "Rempel-Halvorson",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "53a0ff81-1234-4092-863d-772c7becad82",
+            "name": "Baby Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "a4eabe66-20e7-4e07-a173-a1a6506bcad2",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Wonderful Doozy",
+        "price": 697.07,
+        "image": "https://images.unsplash.com/photo-1661361932414-e351bda5c2fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxM3x8SGFpcmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI2MHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Impedit ducimus assumenda rem eligendi. Molestiae occaecati dolorum sint. Consequuntur dolor voluptatem aut ut autem tenetur.",
+        "manufacturer": "Ernser-Parker",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "7817e47f-4735-497e-a324-1e6ff2e53213",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Splendid Tool",
+        "price": 939.28,
+        "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8V2F0Y2h8ZW58MHwwfHx8MTY5NzM2NDI0Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Hic ut ratione laudantium. Sit totam nulla vero qui et.",
+        "manufacturer": "Metz-Schaefer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "cc3a4899-04f2-4876-ad70-2497a1ff676e",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Wonderful Whatsit",
+        "price": 977.33,
+        "image": "https://images.unsplash.com/photo-1484632105053-8662f3194e7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8S2l0Y2hlbndhcmV8ZW58MHwwfHx8MTY5NzM2NDI0M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Placeat aperiam quia esse. Qui sed totam ut magnam. Dolores veniam et dolorum. Dolores placeat repellat dolor ipsum iure et aliquid aliquam.",
+        "manufacturer": "Bechtelar, Bashirian and Emard",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "427c3a50-ae3d-407f-b74a-a385ecdc2a42",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Incredible Appliance",
+        "price": 1016.48,
+        "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMHx8R2FkZ2V0c3xlbnwwfDB8fHwxNjk3MzY0MjQzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptatem vel reiciendis illo ut. Nisi dolor et nobis cupiditate occaecati. Corporis labore qui et aut debitis aspernatur sapiente. Odit doloribus id magnam magni maiores occaecati est voluptatem.",
+        "manufacturer": "Mills-Crooks",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "2c76635c-41e8-4c23-8bb8-2e3a9c30337b",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Splendid Widget",
+        "price": 779.04,
+        "image": "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMHx8QWxjb2hvbHxlbnwwfDB8fHwxNjk3MzY0MjY5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quo ipsam beatae ipsa necessitatibus hic omnis dicta. Aliquam animi minima quidem quibusdam asperiores eaque. Provident animi dignissimos at consequuntur.",
+        "manufacturer": "Cartwright and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1a70c04e-4d8f-49e9-b0c1-79e33dd9e60e",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Incredible Artifact",
+        "price": 471.94,
+        "image": "https://images.unsplash.com/photo-1573495627361-d9b87960b12d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzMHx8U29mdHdhcmV8ZW58MHwwfHx8MTY5NzM2NDI2NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et odio doloremque qui exercitationem. Laborum est voluptas natus eos qui facilis laudantium. Doloremque qui reprehenderit minima adipisci.",
+        "manufacturer": "Cremin Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "a95e72ec-7bcd-4aaf-beea-ca272a579667",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Outstanding Artifact",
+        "price": 1086.94,
+        "image": "https://images.unsplash.com/photo-1503481766315-7a586b20f66d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8Q29mZmVlfGVufDB8MHx8fDE2OTczNjQyNjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Debitis quos delectus vero voluptate mollitia tenetur earum officiis. Commodi vel repudiandae dolor sit officia. Esse veniam saepe est neque sit. Rerum quo nam sequi dolor omnis.",
+        "manufacturer": "Lockman-Beer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "aa95d7ca-3b78-4079-b18f-60dbb07db746",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Marvelous Machine",
+        "price": 834.32,
+        "image": "https://images.unsplash.com/photo-1552196563-55cd4e45efb3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8Rml0bmVzc3xlbnwwfDB8fHwxNjk3MzY0MjYxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Accusamus quia et aut hic. Vero odio laudantium dolor at ex similique quo. Reiciendis qui qui perferendis non accusantium. Voluptas quos voluptatem eveniet et est velit nobis rem.",
+        "manufacturer": "Schoen, Lehner and Jerde",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "50c88372-d4e8-4f8b-8dcb-6c3e0b2938a0",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Extraordinary Tool",
+        "price": 492.99,
+        "image": "https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8Rm9vZHxlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Eligendi incidunt earum quia sapiente eius dignissimos ut. Dignissimos aut optio veritatis quisquam. Sed vitae expedita tempora et nobis. Quas saepe sint explicabo aut.",
+        "manufacturer": "Nitzsche-Harber",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b9e7b62f-78c5-4fe2-a0a2-b27cf1c4714f",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Unbelievable Object",
+        "price": 577.21,
+        "image": "https://images.unsplash.com/photo-1618183876181-3df5b83e7be9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNHx8SGFuZGJhZ3xlbnwwfDB8fHwxNjk3MzY0MjUwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia accusantium est corrupti qui iste iste dolorem. Reprehenderit harum repellendus praesentium accusantium. Et consequatur voluptatem incidunt occaecati dolor earum.",
+        "manufacturer": "Moore-Prohaska",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1f95a2ca-c415-49df-91b6-7d2fb7fc0df5",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Marvelous Object",
+        "price": 1001.91,
+        "image": "https://images.unsplash.com/photo-1555664424-778a1e5e1b48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxFbGVjdHJvbmljc3xlbnwwfDB8fHwxNjk3MzY0MjM5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Saepe voluptas temporibus a neque sunt. Quidem eaque omnis ut doloremque cumque vero non. Et aut quos molestiae aut.",
+        "manufacturer": "Schinner, Mertz and Rogahn",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1f9f532e-ac50-4607-a815-77d9fcb98746",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Incredible Tool",
+        "price": 519.04,
+        "image": "https://images.unsplash.com/photo-1512201078372-9c6b2a0d528a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8SGFuZGJhZ3xlbnwwfDB8fHwxNjk3MzY0MjUwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Laborum qui ipsam eum rerum adipisci. Asperiores ipsa eum aut quo. Esse consequatur nulla non possimus. Quisquam quasi consequatur neque sunt laudantium rem.",
+        "manufacturer": "Schulist Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "16fba2a4-e7a1-450a-99ee-0e7d8e2af743",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Brilliant Device",
+        "price": 346.95,
+        "image": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8VGVjaHxlbnwwfDB8fHwxNjk3MzY0MjYxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Similique explicabo et et nobis. Quod consequatur quis ut saepe impedit in doloribus. Iste tenetur suscipit eius non illo unde quia. Adipisci est voluptatem ducimus quam.",
+        "manufacturer": "Romaguera-West",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "3960dff8-c027-4039-824d-cca3646dd2f2",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Marvelous Engine",
+        "price": 829.33,
+        "image": "https://images.unsplash.com/photo-1568559598349-dbf322d50a48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw1fHxBdXRvbW9iaWxlfGVufDB8MHx8fDE2OTczNjQyNDl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Libero ea velit assumenda quo voluptates iure quia. Reiciendis et delectus unde necessitatibus aut. Dolores voluptatem repudiandae voluptatem exercitationem aut nobis officiis. Sed labore qui quisquam sint minima aperiam blanditiis.",
+        "manufacturer": "Shanahan, Kassulke and Walter",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4f7b653f-3bfc-45c2-8e23-72d6fb696e15",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Outstanding Utensil",
+        "price": 1281.69,
+        "image": "https://images.unsplash.com/photo-1508896694512-1eade558679c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8VG95c3xlbnwwfDB8fHwxNjk3MzY0MjQ4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Fugiat et ratione eos perspiciatis dignissimos dolor odio. Ipsa nisi alias voluptatum ut similique. Enim iure cupiditate debitis omnis.",
+        "manufacturer": "Considine, Kling and Herzog",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "0cb25fa6-f46a-47a3-9c68-58dda34e9fc8",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Ultra Mechanism",
+        "price": 1271.51,
+        "image": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxBcnR8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Doloribus voluptas distinctio tenetur et. Quia minus deleniti expedita aliquam velit delectus. Delectus aut amet quibusdam consequatur autem repellendus autem. Quia aut ducimus voluptates quia sed dicta maxime.",
+        "manufacturer": "Ledner LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5fd02515-d1c1-46a9-abdb-3461b8b1507c",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Super Object",
+        "price": 549.53,
+        "image": "https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxTb2Z0d2FyZXxlbnwwfDB8fHwxNjk3MzY0MjY0fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sint sed sint dolor dolor nihil esse. Alias ratione iure quibusdam illum ipsum sunt eius.",
+        "manufacturer": "Mohr Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f561a7a5-5b62-4e3b-9583-9219c139b473",
+        "product_category_id": "53a0ff81-1234-4092-863d-772c7becad82",
+        "name": "Brilliant Tool",
+        "price": 169.6,
+        "image": "https://images.unsplash.com/photo-1633934542430-0905ccb5f050?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxKZXdlbHJ5fGVufDB8MHx8fDE2OTczNjQyNDF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptas excepturi molestiae quasi cum voluptatem. Omnis voluptas quasi deserunt praesentium. Et a quae placeat. Voluptatum quia inventore maxime blanditiis.",
+        "manufacturer": "Larson-Reichert",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "53a0ff81-1234-4092-863d-772c7becad82",
+            "name": "Baby Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "90cb0c57-8e45-48a2-8192-79ab1c28de25",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Exquisite Instrument",
+        "price": 582.51,
+        "image": "https://images.unsplash.com/photo-1530049478161-0780526964f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8UGxhbnRzfGVufDB8MHx8fDE2OTczNTc1NjV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Distinctio magnam a voluptate amet id. Culpa ratione ut at incidunt. Qui ad iste natus rem hic corrupti harum. Quasi dolorum nulla eos laboriosam porro. Corrupti fugiat vel consequatur omnis voluptas.",
+        "manufacturer": "Schmeler, Johnson and Kozey",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "584f2bbf-9e76-4146-9bae-b70ea1acebbe",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Remarkable Artifact",
+        "price": 218.3,
+        "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8R2FtZXN8ZW58MHwwfHx8MTY5NzM2NDI2M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et quisquam et aut. Temporibus voluptatem maiores quos qui veritatis. Sint voluptatibus cum ratione vitae pariatur. Ad reprehenderit fugiat rem sed.",
+        "manufacturer": "Harber LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "39b7b310-cd57-4a60-8542-f2ba10696a04",
+        "product_category_id": "53a0ff81-1234-4092-863d-772c7becad82",
+        "name": "Mega Gadget",
+        "price": 498.76,
+        "image": "https://images.unsplash.com/photo-1604003567179-a467f97bd200?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sed eligendi aut ab et rem. Fuga sit quis est quas sunt in voluptas. Officiis id saepe iure unde nam dolorem et. Vero libero quaerat enim voluptas vero. Saepe pariatur molestiae in esse commodi ipsam.",
+        "manufacturer": "Raynor, Murray and Jast",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "53a0ff81-1234-4092-863d-772c7becad82",
+            "name": "Baby Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4b12f580-0b7f-43b3-97c3-9e4d9440c6ea",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Marvelous Mechanism",
+        "price": 642.9,
+        "image": "https://images.unsplash.com/photo-1582529024383-b3ee2ca41f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8QmV2ZXJhZ2VzfGVufDB8MHx8fDE2OTczNjQyNTd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et voluptatem similique est culpa. Dolore et dolorem quod veniam eaque vel. Omnis error omnis beatae ea. Nemo fuga est culpa quod temporibus omnis.",
+        "manufacturer": "Morar, Schulist and Spencer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "be9e7892-5b58-4c4d-a706-b45fc5c15bfb",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Mega Implement",
+        "price": 214.6,
+        "image": "https://images.unsplash.com/photo-1497366412874-3415097a27e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOXx8T2ZmaWNlfGVufDB8MHx8fDE2OTczNjQyNzJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quis eveniet recusandae perferendis sint aperiam id beatae eos. Repudiandae est architecto quaerat. Iusto neque omnis qui necessitatibus corrupti. Dolorem corporis corrupti consectetur esse qui.",
+        "manufacturer": "O'Reilly LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "73542ba5-66fa-443c-9ae6-f53db9a69881",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Outstanding Gadget",
+        "price": 306.83,
+        "image": "https://images.unsplash.com/photo-1621719456027-93da798ec181?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8VG95c3xlbnwwfDB8fHwxNjk3MzY0MjQ4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sed a sint aut molestiae est. Recusandae quae distinctio ex culpa consequatur sequi corrupti. Eligendi excepturi eos ipsum illo omnis enim voluptates.",
+        "manufacturer": "Willms Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c2e5452b-edb6-4717-a64d-8f697def3e12",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Exceptional Tool",
+        "price": 835.06,
+        "image": "https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8RnVybml0dXJlfGVufDB8MHx8fDE2OTczNjQyMzl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Earum et assumenda id voluptatibus neque temporibus delectus. Id ut ea dolor cumque quisquam possimus ut. Provident molestias est architecto et explicabo. Facere porro perferendis beatae nihil consequuntur minus voluptatibus.",
+        "manufacturer": "Zboncak-Emard",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4c40713f-e4e8-4ae4-86f9-da28e5ee9bb8",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Splendid Utensil",
+        "price": 411.2,
+        "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8QXBwYXJlbHxlbnwwfDB8fHwxNjk3MzY0MjQwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolores ea quo nemo saepe amet laudantium veritatis. Aut dolorem nobis quia ducimus laudantium eum.",
+        "manufacturer": "Green, Volkman and Weber",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "cc8fb40c-7220-436b-a437-9abc8490d11e",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Splendid Apparatus",
+        "price": 1284.34,
+        "image": "https://images.unsplash.com/photo-1486611367184-17759508999c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Commodi voluptas hic autem aliquid. Tenetur asperiores atque distinctio consequatur eligendi. Officia voluptatem suscipit voluptatem provident sed necessitatibus error mollitia. Quibusdam et eum ex pariatur dolorem.",
+        "manufacturer": "Purdy PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c549bcf1-6b19-4cb1-a448-9755b7a3a34b",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Stupendous Object",
+        "price": 394.79,
+        "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyfHxUb3lzfGVufDB8MHx8fDE2OTczNjQyNDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quisquam blanditiis voluptates voluptatum similique in. Qui impedit eum labore porro excepturi. Placeat similique et omnis velit.",
+        "manufacturer": "Schaden, Streich and Weimann",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c85b18c6-8089-49be-84a7-112c3bb4fc7a",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Fantastic Widget",
+        "price": 780.71,
+        "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxMYXB0b3B8ZW58MHwwfHx8MTY5NzM2NDI0NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia explicabo nemo ab quos. Explicabo magni non velit est quia dolorem reprehenderit. Et rem numquam culpa atque.",
+        "manufacturer": "Nolan-Carroll",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "703e4824-363d-488a-a9e6-a9dcc13d5011",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Spectacular Gadget",
+        "price": 928.86,
+        "image": "https://images.unsplash.com/photo-1535572290543-960a8046f5af?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxUb3lzfGVufDB8MHx8fDE2OTczNjQyNDh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Qui facere explicabo molestiae ipsum ut. Aut sint fugit voluptatem. Fugiat qui sequi doloremque adipisci quia eaque.",
+        "manufacturer": "Keebler PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c2a85c3a-c90e-4971-85c5-00d15df28cfa",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Exquisite Contraption",
+        "price": 1221.35,
+        "image": "https://images.unsplash.com/photo-1593121925328-369cc8459c08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxIZWFkcGhvbmVzfGVufDB8MHx8fDE2OTczNjQyNTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Vero voluptatem ullam et perferendis rerum animi. Voluptatem alias qui hic perspiciatis possimus. At architecto et ut doloremque dolores exercitationem repudiandae. Porro maiores quam dolorem aliquid doloremque fuga placeat.",
+        "manufacturer": "Lesch-Lueilwitz",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "7e5775bd-08c6-4f13-8872-bc2e541704b9",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Exceptional Thingamajig",
+        "price": 286.08,
+        "image": "https://images.unsplash.com/photo-1583142324019-dcd1e0f24d1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8QmV2ZXJhZ2VzfGVufDB8MHx8fDE2OTczNjQyNTd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ullam minus quidem ipsa minima necessitatibus deleniti. Voluptas impedit rerum voluptatum ut molestiae in. Voluptatem blanditiis aut corrupti non eligendi nobis. Et explicabo eos corrupti sunt minima beatae cumque.",
+        "manufacturer": "Raynor PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6b1d67ea-00f1-4c5c-af25-47551674e59f",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Fantastic Gadget",
+        "price": 675.77,
+        "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxPZmZpY2V8ZW58MHwwfHx8MTY5NzM2NDI3Mnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut nobis quo a praesentium perferendis ea voluptas molestiae. Velit nesciunt ea est est distinctio possimus. Autem modi voluptatem voluptatem praesentium inventore saepe. Laborum facilis modi at. Quia ratione non neque aliquid voluptatem.",
+        "manufacturer": "Ruecker LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "fda2e77b-de3a-4dea-b5c3-b819ea399ee9",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Brilliant Machine",
+        "price": 828.2,
+        "image": "https://images.unsplash.com/photo-1614792403436-ba5b3e747604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzMHx8VG9vbHN8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est eos sequi sunt ipsa. Voluptas molestias dicta tenetur soluta voluptates aliquam. Neque quo possimus inventore velit quis veniam neque ut.",
+        "manufacturer": "Weimann Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "0a2e019a-5e23-4bce-a543-dbda8c4e67e5",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Unbelievable Mechanism",
+        "price": 907.16,
+        "image": "https://images.unsplash.com/photo-1603732551681-2e91159b9dc2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8RWxlY3Ryb25pY3N8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Magnam quis nihil maiores voluptatem suscipit provident. Similique sint ducimus est non at est. Sit dolorem vel tempore optio eum et.",
+        "manufacturer": "Wiza and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "60e1c5d9-f01a-4a6b-a173-16120812ccae",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Spectacular Doozy",
+        "price": 456.05,
+        "image": "https://images.unsplash.com/photo-1520408222757-6f9f95d87d5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8Q3JhZnRzfGVufDB8MHx8fDE2OTczNjQyNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Culpa iste tempora nulla et temporibus ut. Quibusdam vitae perspiciatis est aut. Qui quo voluptatem eligendi totam quia molestiae.",
+        "manufacturer": "Borer-Prohaska",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6ea8e92a-ea3b-4f30-a1b6-7289d5f417a2",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Wonderful Doodad",
+        "price": 207.55,
+        "image": "https://images.unsplash.com/photo-1495704907664-81f74a7efd9b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxXYXRjaHxlbnwwfDB8fHwxNjk3MzY0MjQ2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est velit aut nostrum sed porro quos. Dolorem hic sit nesciunt. Quia cumque consequuntur pariatur deleniti facilis tempora. Repudiandae omnis voluptatem ut dolor consequatur.",
+        "manufacturer": "Conn and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "daf2c0b3-df0e-48da-8290-134a5e14db62",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Exceptional Device",
+        "price": 576.55,
+        "image": "https://images.unsplash.com/photo-1473923377535-0002805f57e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzMHx8Q29mZmVlfGVufDB8MHx8fDE2OTczNjQyNjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nam ad qui minus facilis velit et provident. Cumque voluptas omnis necessitatibus. Et non placeat est nisi. A corporis fugit quam minima ducimus aut odio.",
+        "manufacturer": "Cassin-Kutch",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4320b32d-917b-4dce-9fbc-978b61b80385",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Majestic Apparatus",
+        "price": 1056.34,
+        "image": "https://images.unsplash.com/photo-1618365908648-e71bd5716cba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8Qm9va3N8ZW58MHwwfHx8MTY5NzM2NDI0N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Animi facilis quia nesciunt ea quis. Id molestias voluptate sequi non aut laborum. Quos tenetur sed modi est rem molestias. Ipsum quis dolorum eligendi pariatur consequatur sint aliquid numquam.",
+        "manufacturer": "Fritsch, Moen and Kunze",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "23cf7daa-85fd-433c-a6dc-c13e8a7be36d",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Fantastic Mechanism",
+        "price": 890.27,
+        "image": "https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMXx8QXBwYXJlbHxlbnwwfDB8fHwxNjk3MzY0MjQwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sunt sed ratione dolorum. Consequatur facilis placeat dolores quia minus. Debitis aut ut aperiam expedita voluptatum sed quo. Sequi qui saepe magnam aliquam.",
+        "manufacturer": "Lehner, Bradtke and Toy",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "63f53c83-363e-4cd1-b779-d4fe7347a5ca",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Mega Artifact",
+        "price": 1279.91,
+        "image": "https://images.unsplash.com/photo-1498603911539-01ce6c9ad8f5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8SGFpcmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI2MHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Architecto qui ipsa id dolores vel voluptas consequatur. Dolores id laborum qui ea. Fugit a ratione odio odio pariatur. Exercitationem voluptatem occaecati tenetur saepe quia. Velit esse qui qui quia.",
+        "manufacturer": "Simonis-Keeling",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "79a8ae2c-e72b-4502-83f8-c810e5ba9573",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Mega Doozy",
+        "price": 1203.17,
+        "image": "https://images.unsplash.com/photo-1594434533760-02e0f3faaa68?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNHx8SGVhZHBob25lc3xlbnwwfDB8fHwxNjk3MzY0MjUxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ea dolorem et saepe velit. Velit aliquam omnis facilis veritatis voluptatem. Et itaque veritatis rerum.",
+        "manufacturer": "O'Conner-McLaughlin",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9a9c384e-33ed-4530-bc56-6a566c122423",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Incredible Whatsit",
+        "price": 1059.8,
+        "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxDb3NtZXRpY3N8ZW58MHwwfHx8MTY5NzM2NDI0Mnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ut molestias molestias qui fugiat corporis. Consequatur voluptas molestias voluptas voluptas adipisci error quo dolores. Dolorum non est sed iure non. Eum sunt recusandae qui non quod aut omnis.",
+        "manufacturer": "Lebsack, Hackett and Sauer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "11606046-080e-4794-99dc-847211920391",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Super Apparatus",
+        "price": 304.38,
+        "image": "https://images.unsplash.com/photo-1521840233161-295ed621e056?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw1fHxDb3NtZXRpY3N8ZW58MHwwfHx8MTY5NzM2NDI0Mnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Libero eligendi modi atque repellat et quos temporibus. Omnis esse similique mollitia earum mollitia aut. Expedita totam et voluptate quam consequatur sint perspiciatis voluptate. Fugit sit id nostrum aut autem quia quas.",
+        "manufacturer": "Oberbrunner, Turner and Braun",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f351a3de-8d47-40fb-b5c4-a9479a276052",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Stupendous Contraption",
+        "price": 485.07,
+        "image": "https://images.unsplash.com/photo-1625865019845-7b2c89b8a8a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxCZXZlcmFnZXN8ZW58MHwwfHx8MTY5NzM2NDI1N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Necessitatibus maiores quo perferendis est ex et. Commodi nisi error quaerat saepe dolores inventore illo. Accusantium eum alias mollitia in totam. Molestias voluptates dolores magnam.",
+        "manufacturer": "Schaefer Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "345c8c09-dff1-4f87-823c-99e8b15714fa",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Super Instrument",
+        "price": 1103.03,
+        "image": "https://images.unsplash.com/photo-1544006659-f0b21884ce1d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8TGFwdG9wfGVufDB8MHx8fDE2OTczNjQyNDR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Provident consequuntur est dolorem facilis sit adipisci. Qui voluptatem repellat voluptatem sit. Eligendi aut eveniet reiciendis aut iusto et.",
+        "manufacturer": "Grady LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "6367bfdc-a2b8-4bbb-a44f-d46b77d36f67",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Fantastic Device",
+        "price": 609.27,
+        "image": "https://images.unsplash.com/photo-1536257104079-aa99c6460a5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8T3V0ZG9vcnxlbnwwfDB8fHwxNjk3MzY0MjU2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptatibus porro minima alias nostrum iste sed voluptatibus. Laudantium praesentium aperiam quidem praesentium rerum ullam labore in. Velit quidem illum voluptatibus repudiandae officia et. Modi eligendi dolores necessitatibus necessitatibus.",
+        "manufacturer": "Ferry-Bruen",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1f21ca8e-7696-4adc-90a0-987cd98192fb",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Stupendous Whatsit",
+        "price": 733.46,
+        "image": "https://images.unsplash.com/photo-1560508180-03f285f67ded?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8QmV2ZXJhZ2VzfGVufDB8MHx8fDE2OTczNjQyNTd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et exercitationem dolor nisi corrupti. Rem quia occaecati libero repudiandae iure ullam. Molestias id quo nihil consequuntur eos. Nostrum sunt id et sequi.",
+        "manufacturer": "Leffler, Mann and Runolfsson",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9d1a5c3e-54a1-4342-ac95-8c89bc58de1b",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Splendid Thingamajig",
+        "price": 444.96,
+        "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyfHxXaW5lfGVufDB8MHx8fDE2OTczNjQyNjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et eum aliquam sit facere dicta incidunt. Officia quaerat et velit quia odit iure nemo reiciendis. Sit doloribus quis dolor aspernatur laboriosam eos. Quia quod quam ut.",
+        "manufacturer": "DuBuque-Schowalter",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "58fb0b58-5372-4539-a87d-8f2dac3c7589",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Unbelievable Implement",
+        "price": 1071.57,
+        "image": "https://images.unsplash.com/photo-1548767797-d8c844163c4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxQZXRzfGVufDB8MHx8fDE2OTczNjQyNTh8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolorem sapiente quidem et atque dolorum itaque. Suscipit alias voluptatibus maiores iste odio. Non ut non debitis qui. Et delectus asperiores aperiam aut.",
+        "manufacturer": "Wisoky, Lockman and Tillman",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "fd77e7ae-6a3e-4e97-8d9e-d8ce58375d68",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Ultra Apparatus",
+        "price": 826.22,
+        "image": "https://images.unsplash.com/photo-1601410253654-6c738a5acb97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMnx8QXV0b21vYmlsZXxlbnwwfDB8fHwxNjk3MzY0MjQ5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Perspiciatis eos qui aperiam fugiat quod cum consequatur. Dolores amet ipsam impedit doloribus. Sed asperiores delectus eveniet. Provident sed aliquam amet fugiat incidunt non ex.",
+        "manufacturer": "Rohan, Thompson and Renner",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c0e3e76f-3277-490e-9371-72d23b37b2da",
+        "product_category_id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+        "name": "Fantastic Whatsit",
+        "price": 260.13,
+        "image": "https://images.unsplash.com/photo-1598908314732-07113901949e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8Q29mZmVlfGVufDB8MHx8fDE2OTczNjQyNjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Excepturi sunt qui molestiae voluptatum aliquid at facilis vel. Maxime quia ipsa tempora sed hic. Rem consequatur error dolores aut corporis aut voluptate. Doloremque nulla repellat ad ratione.",
+        "manufacturer": "Steuber LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "46eae14b-4271-4e71-a1d5-f371ecf8ebca",
+            "name": "Art and Crafts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1353d7b4-09a8-40b1-85af-a22b49a3ae96",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Remarkable Utensil",
+        "price": 597.11,
+        "image": "https://images.unsplash.com/photo-1600428877878-1a0fd85beda8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8U2tpbmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Qui eum quasi est harum sunt numquam. Dolorem est odit inventore accusantium hic.",
+        "manufacturer": "Mante Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "513ae6bd-c0bd-4d41-9cde-18f5df2978ce",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Brilliant Mechanism",
+        "price": 256.4,
+        "image": "https://images.unsplash.com/photo-1524758631624-e2822e304c36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxGdXJuaXR1cmV8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nam ea tenetur quibusdam. Voluptatem aut ut recusandae aspernatur magni culpa aut delectus. Eligendi ut cumque non quae aut. Rerum praesentium rerum quod nisi quod beatae quos et.",
+        "manufacturer": "Ortiz, Ledner and Ankunding",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "4d2a5612-6635-4c64-8630-c383193dc5b7",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Mega Object",
+        "price": 845.55,
+        "image": "https://images.unsplash.com/photo-1516298773066-c48f8e9bd92b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8T3V0ZG9vcnxlbnwwfDB8fHwxNjk3MzY0MjU2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Eaque sint deleniti id nesciunt impedit consequatur deserunt. Id dolor sed optio sunt consequatur eius aut esse. Quia placeat asperiores perferendis. Molestias corrupti nam neque accusamus voluptates ipsa excepturi.",
+        "manufacturer": "Kunze-D'Amore",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f1922fc6-f0f5-4b93-8ce0-fc2aa24b0272",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Exquisite Doozy",
+        "price": 744.74,
+        "image": "https://images.unsplash.com/photo-1553322378-eb94e5966b0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8UGV0c3xlbnwwfDB8fHwxNjk3MzY0MjU4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Incidunt molestiae voluptatem voluptatem dolorem ut. Tempora aut tempore et nihil reiciendis. Fugiat distinctio molestiae excepturi qui soluta doloribus commodi. Sint qui minus quos amet pariatur.",
+        "manufacturer": "Herman-Ruecker",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "430138d1-a097-4429-b4e4-a753f4cfa2dc",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Fantastic Doodad",
+        "price": 946.57,
+        "image": "https://images.unsplash.com/photo-1622805199349-ada0338f7c0b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8R2FkZ2V0c3xlbnwwfDB8fHwxNjk3MzY0MjQzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quasi molestias dolorem ea ipsam. Sit rerum aliquam omnis aut. Et qui similique repellat quia aliquam aut in. Sapiente dolores quis optio voluptas magnam similique dolores.",
+        "manufacturer": "Russel PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "d0a67f3b-0391-4a70-bdfe-ec9dedcf8fd5",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Remarkable Instrument",
+        "price": 1146.51,
+        "image": "https://images.unsplash.com/photo-1550581190-9c1c48d21d6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8RnVybml0dXJlfGVufDB8MHx8fDE2OTczNjQyMzl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Saepe nostrum voluptate perferendis molestiae dicta harum voluptatem eos. Eligendi id ex temporibus impedit mollitia ut corrupti illo. Possimus autem quae minus quos quia iure impedit molestias. Qui dolor dolores officiis hic doloremque eos.",
+        "manufacturer": "Roberts, Mayer and Muller",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9fa2c2b8-481d-4f88-a1f6-88d24884c1eb",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Stupendous Doozy",
+        "price": 797.75,
+        "image": "https://images.unsplash.com/photo-1517026575980-3e1e2dedeab4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyfHxBdXRvbW9iaWxlfGVufDB8MHx8fDE2OTczNjQyNDl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quo velit excepturi illum delectus laborum molestias voluptatem. Odio numquam at eos qui. Nihil id odio ut ipsa ea. Est temporibus provident aut voluptas.",
+        "manufacturer": "Abbott, Bradtke and Okuneva",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "81d92452-6b84-4de5-b48e-a1312b134767",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Outstanding Machine",
+        "price": 817.04,
+        "image": "https://images.unsplash.com/photo-1587754256282-a11d04e3472d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxNYWtldXB8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Veritatis harum quia cumque rerum quos earum aliquid modi. Est alias consequatur molestiae doloremque rerum qui. Animi esse et sit hic. Non aliquid est assumenda perferendis iure dolore nobis.",
+        "manufacturer": "Leuschke, Zboncak and Zieme",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "81bdc87c-f2ed-4af1-9c99-9af278cff999",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Fantastic Utensil",
+        "price": 367.47,
+        "image": "https://images.unsplash.com/photo-1695653422259-8a74ffe90401?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MXwxfHNlYXJjaHw4fHxGb29kfGVufDB8MHx8fDE2OTczNjQyNjJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Doloremque quia ratione non qui eos recusandae suscipit. Molestiae est eius nisi iusto quas. Mollitia est facere qui rem veritatis sequi expedita. A repellendus dolor commodi necessitatibus eum dolorem.",
+        "manufacturer": "Hirthe, Hane and Kutch",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "a8a4c028-79c7-4c32-bf8d-aa95bad7da71",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Extraordinary Apparatus",
+        "price": 1288.71,
+        "image": "https://images.unsplash.com/photo-1540247722900-f91e38e1f36c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8U3RhdGlvbmVyeXxlbnwwfDB8fHwxNjk3MzY0MjU1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptatem ea in nam in nam natus voluptas. Laborum eligendi ut occaecati. Distinctio et non ullam recusandae vero unde.",
+        "manufacturer": "Langworth-Torp",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1f4f4e1b-9743-4b75-ba23-91039f979440",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Mega Utensil",
+        "price": 925.05,
+        "image": "https://images.unsplash.com/photo-1476900164809-ff19b8ae5968?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxDYW5kbGVzfGVufDB8MHx8fDE2OTczNjQyNjJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Atque voluptas excepturi consequatur ducimus libero nesciunt. Eius distinctio voluptatibus beatae distinctio quis. Ut illo non est corporis.",
+        "manufacturer": "Grady, Schmitt and Kub",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ae72c99b-0cce-4d2b-abb7-dc650458347f",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Outstanding Contraption",
+        "price": 200.21,
+        "image": "https://images.unsplash.com/photo-1562229125-6d6075419a22?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8R2FtZXN8ZW58MHwwfHx8MTY5NzM2NDI2M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quia facere tenetur voluptas voluptas. Optio dolores dolorum et repellat occaecati. Aspernatur fuga molestias occaecati eum voluptatem.",
+        "manufacturer": "Padberg-Schowalter",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "c992db3b-e4f2-4cca-8e6a-4ae570931abe",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Outstanding Apparatus",
+        "price": 240.49,
+        "image": "https://images.unsplash.com/photo-1521193089946-7aa29d1fe776?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8U2tpbmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut non explicabo laboriosam quasi in. Ullam molestias ut quidem explicabo et cupiditate et. Eum quos a ut temporibus enim quia consequatur rerum. At ipsam dolores officiis esse cupiditate enim quam.",
+        "manufacturer": "Okuneva, Kertzmann and Volkman",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "7d731e0d-746b-4a8e-ba48-12f96496c54a",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Mega Thingamajig",
+        "price": 401.93,
+        "image": "https://images.unsplash.com/photo-1577962272294-564f38f71d90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8UGVyZnVtZXxlbnwwfDB8fHwxNjk3MzY0MjUyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et at nobis non voluptates atque sit magnam ipsa. Sit officiis sint nostrum eum eos non incidunt. Delectus velit blanditiis vero debitis error est.",
+        "manufacturer": "Hintz, Franecki and Hickle",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "3905e420-115d-4fdb-8a6f-3f4bb0f43394",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Exquisite Utensil",
+        "price": 303.4,
+        "image": "https://images.unsplash.com/photo-1603335730747-ca17baa3aac2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOHx8QXBwbGlhbmNlc3xlbnwwfDB8fHwxNjk3MzY0MjY1fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sequi rerum quas et quos. Ipsam maiores quos et qui neque sed animi qui. Doloribus accusantium id et.",
+        "manufacturer": "Bergstrom, Hill and Howe",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e5575560-09f1-4756-acf5-695896c32a77",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Spectacular Widget",
+        "price": 1135.52,
+        "image": "https://images.unsplash.com/photo-1557653472-b6fbb664920f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNXx8QWxjb2hvbHxlbnwwfDB8fHwxNjk3MzY0MjY5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Error velit quis quisquam nihil praesentium ducimus ut quos. Asperiores rerum consequatur aut reprehenderit. Recusandae fuga velit vitae adipisci eaque eaque. Delectus magni eligendi consequatur impedit sed eos rerum.",
+        "manufacturer": "Beer and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "acac89a1-e63c-4716-8f7a-303e9f1f67b2",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Outstanding Gizmo",
+        "price": 477.03,
+        "image": "https://images.unsplash.com/photo-1556760692-4a3fde615bb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyOXx8SG9tZURlY29yfGVufDB8MHx8fDE2OTczNjQyNTZ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sed iusto dolores dolor ducimus ut dignissimos delectus. Voluptas voluptatibus tenetur qui quis fuga vero consequatur officia. Eum corrupti sed amet inventore maxime. Totam atque aut ducimus voluptas quod quia voluptatem sed.",
+        "manufacturer": "Nitzsche, Robel and Kunze",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "96111213-dfc2-4e76-bccc-29e681b85c0d",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Mega Contraption",
+        "price": 916.05,
+        "image": "https://images.unsplash.com/photo-1596207498818-edb80522f50b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8R2FkZ2V0c3xlbnwwfDB8fHwxNjk3MzY0MjQzfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ipsum repellat natus voluptatum quia ut qui et iure. Architecto molestiae sed eligendi fuga hic doloribus. Assumenda possimus cum laudantium dolor.",
+        "manufacturer": "Little-Sawayn",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "610ad34c-ac1b-4362-a627-8a072e3a5501",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Incredible Device",
+        "price": 1244.75,
+        "image": "https://images.unsplash.com/photo-1561212856-44e9bae482aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxN3x8Q2FuZGxlc3xlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Corporis repudiandae saepe qui. Consectetur quia nemo qui fugit.",
+        "manufacturer": "McClure PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "8d51d7f7-9dc9-44a8-8a50-084cf9d4e446",
+        "product_category_id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+        "name": "Exquisite Utensil",
+        "price": 1097.75,
+        "image": "https://images.unsplash.com/photo-1598826867442-9ef9e2527b1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw2fHxTbWFydHBob25lfGVufDB8MHx8fDE2OTczNjQyNDV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et quisquam temporibus repellendus sed at. Deleniti a nostrum voluptatem reprehenderit nihil.",
+        "manufacturer": "Bergnaum PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "2806a03f-b004-47ad-9411-daa958e5ba91",
+            "name": "Musical Instruments",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "5b3b4551-2f5a-499d-a459-adf2d15ad69a",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Extraordinary Engine",
+        "price": 1266.02,
+        "image": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxBcHBhcmVsfGVufDB8MHx8fDE2OTczNjQyNDB8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quae non et recusandae et. Perferendis quis odio cupiditate autem. Nemo dolorem eius mollitia hic nostrum accusamus. Non qui consequatur voluptatem quo aperiam voluptatum sed culpa. Qui voluptas minus eveniet eligendi hic.",
+        "manufacturer": "Schowalter, Hill and Walsh",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "eacd0379-0e7b-4b8d-bbde-977363a1dd6a",
+        "product_category_id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+        "name": "Awesome Device",
+        "price": 1096.16,
+        "image": "https://images.unsplash.com/photo-1601049413574-214d105b26e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMXx8Q29zbWV0aWNzfGVufDB8MHx8fDE2OTczNjQyNDJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Veritatis ut harum sunt illo eveniet. Voluptatem laudantium aut reprehenderit quos. Dolor et maxime perferendis molestias atque. Nam officiis exercitationem dolores aliquid dolores.",
+        "manufacturer": "Hermiston-Bergnaum",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "e7e1bc83-96c0-448d-aa9a-6103bff732e4",
+            "name": "Kitchenware",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "64b2c411-c5ff-4cf2-8220-3bf2e0a06e9a",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Ultra Object",
+        "price": 1109.76,
+        "image": "https://images.unsplash.com/photo-1515940175183-6798529cb860?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxHYWRnZXRzfGVufDB8MHx8fDE2OTczNjQyNDN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Cum ut possimus praesentium ad. Esse minima dolorum ipsam. Quia cumque vero est consequatur non sint. Voluptas ipsa nam illo ipsum dolores velit sapiente. Nulla qui rerum nemo eos voluptatum.",
+        "manufacturer": "Miller, Torp and Dickens",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ffb7641b-8182-4b53-8c66-95547b5d2b9d",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Ultra Machine",
+        "price": 1031.41,
+        "image": "https://images.unsplash.com/photo-1572742241872-40dabdcd31c7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxBdXRvbW9iaWxlfGVufDB8MHx8fDE2OTczNjQyNDl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Itaque vitae omnis voluptas aperiam nulla. Qui dolorem tempore rerum fuga. At aspernatur error cumque repellat.",
+        "manufacturer": "Thompson-Aufderhar",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "79893f85-01cc-4698-9bda-39dc9fd34cc9",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Stupendous Artifact",
+        "price": 734.21,
+        "image": "https://images.unsplash.com/photo-1578301978018-3005759f48f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxM3x8UGFpbnRpbmd8ZW58MHwwfHx8MTY5NzM2NDI2Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est voluptatibus itaque ut laboriosam. Consequatur pariatur minus libero soluta quidem deleniti laudantium minus. Reiciendis nisi pariatur impedit hic officia quos.",
+        "manufacturer": "Lynch-Yundt",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "daba2ec4-c07f-4005-8a48-67393b8156ba",
+        "product_category_id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+        "name": "Stupendous Widget",
+        "price": 580.1,
+        "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8QXBwYXJlbHxlbnwwfDB8fHwxNjk3MzY0MjQwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sit laudantium nostrum eaque enim corrupti ut debitis. Excepturi maiores illum vitae cum. Nihil perferendis ut nihil.",
+        "manufacturer": "Langosh, Ryan and Collins",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ab5d6bed-9a11-4996-854c-81567fa191af",
+            "name": "Home Appliances",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "801d328a-c77d-4e45-bbea-7f4c59b77cef",
+        "product_category_id": "53a0ff81-1234-4092-863d-772c7becad82",
+        "name": "Splendid Widget",
+        "price": 1152.15,
+        "image": "https://images.unsplash.com/photo-1544725121-be3bf52e2dc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxTbWFydHBob25lfGVufDB8MHx8fDE2OTczNjQyNDV8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dignissimos voluptatem tempora qui autem hic. Suscipit eum quas tenetur voluptatibus provident eveniet perspiciatis. Facilis fuga ullam eos nulla eaque culpa. Quis quo vitae cumque. Deserunt tempora necessitatibus commodi quis.",
+        "manufacturer": "Auer LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "53a0ff81-1234-4092-863d-772c7becad82",
+            "name": "Baby Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e9663e6b-ed86-4bc1-8387-5800acb1ff16",
+        "product_category_id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+        "name": "Unbelievable Artifact",
+        "price": 1235.65,
+        "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8U29mdHdhcmV8ZW58MHwwfHx8MTY5NzM2NDI2NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Excepturi est et et consectetur itaque. Molestias debitis odit eos sed omnis corporis. Similique veritatis et soluta omnis. Rerum sit ut sed eveniet et est.",
+        "manufacturer": "Moore, Blick and Schneider",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "f18dd85d-12ea-4816-b9d7-2a35bc95a394",
+            "name": "Garden Tools",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "46b83186-16e9-48f6-9f5f-d1d100035fe8",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Splendid Instrument",
+        "price": 481.95,
+        "image": "https://images.unsplash.com/photo-1606503153255-59d8b8b82176?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8R2FtZXN8ZW58MHwwfHx8MTY5NzM2NDI2M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolores repellendus hic sint distinctio quis porro. Explicabo et autem illo. Sunt in voluptatum architecto beatae. Inventore consequuntur amet illum labore fuga cumque ea. Quos ea vitae iure.",
+        "manufacturer": "D'Amore-Hoeger",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9915adb1-6dd4-4031-936a-0ac901438436",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Majestic Doozy",
+        "price": 1102.57,
+        "image": "https://images.unsplash.com/photo-1496096265110-f83ad7f96608?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMHx8VGVjaHxlbnwwfDB8fHwxNjk3MzY0MjYxfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Omnis voluptatem sed aliquid officiis cupiditate officiis. Est non exercitationem est a aliquid. Quas est rerum voluptatum.",
+        "manufacturer": "Homenick, White and Torp",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "872c817b-32e0-4739-a6c8-60de40e81938",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Super Appliance",
+        "price": 230.66,
+        "image": "https://images.unsplash.com/photo-1615313476205-c825ad02fb80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMXx8QWxjb2hvbHxlbnwwfDB8fHwxNjk3MzY0MjY5fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut quas quasi voluptatem. Velit vitae molestiae ipsa vitae eveniet. Omnis ea optio repellendus eligendi consectetur quia pariatur. Quod vitae dolorem molestias nam aspernatur.",
+        "manufacturer": "Gorczany, Brown and Goldner",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "574255bb-06b6-4b68-b040-e2c297a21b4e",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Incredible Thingamajig",
+        "price": 1022.63,
+        "image": "https://images.unsplash.com/photo-1444418776041-9c7e33cc5a9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8Q29mZmVlfGVufDB8MHx8fDE2OTczNjQyNjd8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et ratione id aliquid rerum quas aut reprehenderit. Et maiores voluptas perferendis quam et. Quia qui officiis natus officiis et eum recusandae.",
+        "manufacturer": "D'Amore-Douglas",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "648ca644-df00-414a-8188-81f8c0205797",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Incredible Apparatus",
+        "price": 167.66,
+        "image": "https://images.unsplash.com/photo-1516307318288-46d4194fe79e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNXx8U2tpbmNhcmV8ZW58MHwwfHx8MTY5NzM2NDI1OXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut sed voluptatem hic sed. Minima iusto necessitatibus voluptatem voluptatibus non aliquid. Perspiciatis laudantium ea voluptas consequuntur.",
+        "manufacturer": "Turner PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "9830a549-0726-47c2-be5b-e7591362cde5",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Stupendous Instrument",
+        "price": 970.15,
+        "image": "https://images.unsplash.com/photo-1548741396-8fc32fa22ffd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8Q2hvY29sYXRlc3xlbnwwfDB8fHwxNjk3MzY0MjcwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptatem magni ut quaerat fugit quia. Provident sunt aperiam rerum cum sit. Molestias voluptatem fuga autem eligendi assumenda libero alias.",
+        "manufacturer": "Quitzon-Jaskolski",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "44ac3b7a-4a81-42eb-81f6-e1abad719151",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Super Utensil",
+        "price": 115.24,
+        "image": "https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8Q3JhZnRzfGVufDB8MHx8fDE2OTczNjQyNjR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est impedit iste animi rerum sit ut accusantium. Facilis nihil sapiente sed est esse. Facere minus vel quod ullam voluptas quia. Velit id tempora quia ipsum quidem maxime.",
+        "manufacturer": "Wisoky, Berge and Kessler",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "8ede0af9-3bef-4776-9822-8d0b288f7f34",
+        "product_category_id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+        "name": "Stupendous Mechanism",
+        "price": 352.06,
+        "image": "https://images.unsplash.com/photo-1503236823255-94609f598e71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOXx8Q29zbWV0aWNzfGVufDB8MHx8fDE2OTczNjQyNDJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Expedita ratione alias rem velit. Eaque at sed sint et nulla et officiis quibusdam.",
+        "manufacturer": "Schiller, Schroeder and Yost",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "ce8ffbf3-3a8c-49e1-b9e6-e1fc3834f5a3",
+            "name": "Office Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "ceb0718d-8fa0-4aac-b5be-bf0212648858",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Unbelievable Instrument",
+        "price": 940.83,
+        "image": "https://images.unsplash.com/photo-1523349312806-f5dde0a01c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxPcmdhbmljfGVufDB8MHx8fDE2OTczNjQyNzB8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Aut voluptatem enim ipsum. Id aut ea excepturi doloremque modi error temporibus facere. Incidunt voluptas neque aliquid vel ipsam velit. Ipsam est id nemo aut voluptas ut.",
+        "manufacturer": "Gerlach PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "a58b2523-829a-40c4-bca3-9c10c8286b97",
+        "product_category_id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+        "name": "Exceptional Appliance",
+        "price": 1216.04,
+        "image": "https://images.unsplash.com/photo-1608539733292-190446b22b83?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxTdW5nbGFzc2VzfGVufDB8MHx8fDE2OTczNjQyNTN8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est provident quaerat ad libero dolor. Numquam rerum sunt sit fugit nemo mollitia aut. Quod veniam consequatur provident odio ea sed a. Laborum sint temporibus voluptas. Sint veniam rerum nemo illo veritatis odit.",
+        "manufacturer": "McCullough-Schaefer",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "12b8a87a-4195-4fb7-9a59-d3ba64cbb7f6",
+            "name": "Furniture",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "3c8ef997-00a9-4cd3-9f1b-f517d649f893",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Majestic Widget",
+        "price": 257.75,
+        "image": "https://images.unsplash.com/photo-1497935586351-b67a49e012bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw1fHxDb2ZmZWV8ZW58MHwwfHx8MTY5NzM2NDI2N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Commodi harum velit illum nemo optio sed placeat. Reprehenderit voluptatem voluptatem omnis in culpa. Dolores quibusdam ex ipsum veritatis.",
+        "manufacturer": "Hickle Inc",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "f6af2244-51eb-41d7-97ba-01275aaad518",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Splendid Mechanism",
+        "price": 1065.41,
+        "image": "https://images.unsplash.com/photo-1557149559-d74af2d38a1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxBbGNvaG9sfGVufDB8MHx8fDE2OTczNjQyNjl8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Porro vero ex quos veritatis magni officia quos. Adipisci ut fuga modi quia ea nisi. Dolores harum debitis ut quas provident molestias ut impedit. Velit omnis temporibus quod ad.",
+        "manufacturer": "Steuber PLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "644005ae-9bb5-427f-adfa-249361865995",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Brilliant Widget",
+        "price": 618.82,
+        "image": "https://images.unsplash.com/photo-1546695259-ad30ff3fd643?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw3fHxCZXZlcmFnZXN8ZW58MHwwfHx8MTY5NzM2NDI1N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Sit sed numquam alias voluptas ut qui. Consequatur doloremque et error. Rerum numquam sed sunt perspiciatis sint earum ut. Rem nemo ut quam soluta architecto suscipit repellendus vitae.",
+        "manufacturer": "Kerluke, Aufderhar and Reinger",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e1f1636c-9ac7-4de4-9c4e-0bc15ec38257",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Outstanding Machine",
+        "price": 1265.24,
+        "image": "https://images.unsplash.com/photo-1622185135505-2d795003994a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyfHxCaWtlc3xlbnwwfDB8fHwxNjk3MzY0MjY2fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quos aperiam inventore rem molestiae illo temporibus impedit. Minima fugit nam omnis modi saepe sint qui sint. Ut assumenda suscipit quia ut.",
+        "manufacturer": "Lynch-Quitzon",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1277ade8-2f0f-4d6e-8b19-15833606c67f",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Exceptional Object",
+        "price": 648.18,
+        "image": "https://images.unsplash.com/photo-1595425959632-34f2822322ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzfHxQZXJmdW1lfGVufDB8MHx8fDE2OTczNjQyNTJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Libero corporis sed earum maiores maiores rerum. Facere laborum tempore itaque tenetur alias velit. In omnis et aut sequi quas nulla qui. Voluptatibus quam qui ab rerum saepe sequi impedit.",
+        "manufacturer": "Gleichner-White",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1a3886d6-c818-469f-9e57-55279e667a4a",
+        "product_category_id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+        "name": "Brilliant Doozy",
+        "price": 1226.54,
+        "image": "https://images.unsplash.com/photo-1504198266287-1659872e6590?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxQbGFudHN8ZW58MHwwfHx8MTY5NzM1NzU2NXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Vel nihil nihil sed esse nemo laudantium quo. Sit blanditiis eum voluptas et distinctio nisi. Reprehenderit incidunt eos fugiat quisquam odio et tempore. Qui velit deleniti nihil dolore soluta.",
+        "manufacturer": "Miller Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "bb24adb8-ff04-425f-ae52-3fcec71886f6",
+            "name": "Electronics",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "587da6ee-e19a-44a2-b966-da31cf2b537c",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Remarkable Utensil",
+        "price": 623.59,
+        "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw1fHxGaXRuZXNzfGVufDB8MHx8fDE2OTczNjQyNjF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Ut officiis voluptas aliquam sit ratione facere. Ut et iusto ab dolorem. Provident repudiandae autem molestiae est hic sit laudantium.",
+        "manufacturer": "Lowe-Miller",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b85d9979-a133-4792-8a33-cd628202fd42",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Awesome Doozy",
+        "price": 636.53,
+        "image": "https://images.unsplash.com/photo-1561030144-775b0ba95af6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxfHxIb21lRGVjb3J8ZW58MHwwfHx8MTY5NzM2NDI1Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Veritatis blanditiis molestiae expedita sit voluptates animi. Qui deserunt omnis dolor ea incidunt sit et. Ut consequatur labore quae minus. Aperiam quis fugiat esse exercitationem laborum labore.",
+        "manufacturer": "Yost, Pfannerstill and Beatty",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "bc1b7808-9478-418e-b1d4-83fa98a13ae0",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Splendid Engine",
+        "price": 1297.02,
+        "image": "https://images.unsplash.com/photo-1484417894907-623942c8ee29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyNnx8U29mdHdhcmV8ZW58MHwwfHx8MTY5NzM2NDI2NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Quos aliquid autem dolor quo fugiat eum. Quos et blanditiis provident non dolor. Non est sit vitae. Sunt et quisquam provident voluptatem velit distinctio excepturi quas.",
+        "manufacturer": "McLaughlin-Beier",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "270be0c9-515d-4d0f-b55d-1108be497e5d",
+        "product_category_id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+        "name": "Stupendous Doozy",
+        "price": 778.66,
+        "image": "https://images.unsplash.com/photo-1556909114-89e7f2bcbf97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwzMHx8S2l0Y2hlbndhcmV8ZW58MHwwfHx8MTY5NzM2NDI0M3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolorem et cumque tempora nihil fugit non qui. Totam qui repellat excepturi dolorem voluptatem. Laboriosam praesentium qui id. Dolore vero qui eum aut at autem. Natus a ducimus corrupti ut.",
+        "manufacturer": "Wehner Ltd",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "6a342ad8-380c-4977-9fe9-cdb6b0e7310e",
+            "name": "Books",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "860a5ef4-7338-4b6a-94de-3cfc0c9ea9db",
+        "product_category_id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+        "name": "Incredible Tool",
+        "price": 247.41,
+        "image": "https://images.unsplash.com/photo-1592317295760-5c1f677dfc78?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxKZXdlbHJ5fGVufDB8MHx8fDE2OTczNjQyNDF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Distinctio laborum nam aliquid est. Sit minus temporibus tempore maxime.",
+        "manufacturer": "Stark LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92668c60-d0ce-42e5-aef3-fb3b771ff570",
+            "name": "Outdoor Gear",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "905df54e-334c-4fe4-b9c2-98c5d6eda49c",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Incredible Implement",
+        "price": 442.05,
+        "image": "https://images.unsplash.com/photo-1522276498395-f4f68f7f8454?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMnx8UGV0c3xlbnwwfDB8fHwxNjk3MzY0MjU4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et nobis nobis et voluptatem. Voluptatem rem ea iste odit voluptas minima nemo. Impedit sed quod est sit. Molestiae perspiciatis in enim. Quibusdam veniam dignissimos similique illo impedit.",
+        "manufacturer": "Heller, Hahn and Hilpert",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1c3e0788-fb1c-41b1-8e4a-2169b10cf386",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Amazing Device",
+        "price": 455.28,
+        "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw3fHxGdXJuaXR1cmV8ZW58MHwwfHx8MTY5NzM2NDIzOXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Nemo tempore quo sed consectetur. Id deserunt eius quis voluptatem esse dolores ut. Ut at velit ut tempore. Animi sapiente incidunt odio temporibus. Accusamus dignissimos optio fugit quam placeat mollitia.",
+        "manufacturer": "Reichert-Rau",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "44583a26-dfd1-48e2-a8c0-5ea2e54d566f",
+        "product_category_id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+        "name": "Wonderful Implement",
+        "price": 376.24,
+        "image": "https://images.unsplash.com/photo-1502464646773-37408e4d6de0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxNnx8T3JnYW5pY3xlbnwwfDB8fHwxNjk3MzY0MjcwfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Et aut et aspernatur. Quia omnis iste voluptatem non magni qui. Non inventore inventore ea optio. Culpa et temporibus animi provident veniam autem.",
+        "manufacturer": "Lehner and Sons",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "92f23994-84e9-4bb1-9b1a-010a79929460",
+            "name": "Health Supplements",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "99efb643-19e0-49b5-b240-6c09c4de07ee",
+        "product_category_id": "0934411a-9207-4cf1-824c-6909433402d8",
+        "name": "Spectacular Appliance",
+        "price": 871.2,
+        "image": "https://images.unsplash.com/photo-1541088120351-d566aa6ac53f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyM3x8TWFrZXVwfGVufDB8MHx8fDE2OTczNjQyNTR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Alias laborum amet incidunt quis aspernatur. Earum fugit facilis pariatur blanditiis ducimus ut non. Quia nulla delectus voluptatem voluptas. Fugit necessitatibus quam sunt dolorum amet.",
+        "manufacturer": "Torphy, Predovic and Kihn",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "0934411a-9207-4cf1-824c-6909433402d8",
+            "name": "Travel Accessories",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e24a86af-fa51-436c-a579-29375cd592c5",
+        "product_category_id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+        "name": "Extraordinary Engine",
+        "price": 204.12,
+        "image": "https://images.unsplash.com/photo-1521986329282-0436c1f1e212?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw4fHxTbmFja3N8ZW58MHwwfHx8MTY5NzM2NDI3MXww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Iusto voluptatem dolorem excepturi voluptatum qui qui. Aut corrupti ipsum quos aliquid doloribus. Ut alias fugiat aut repudiandae veniam delectus. Sit sit alias est praesentium sit dolorum similique.",
+        "manufacturer": "Parker-O'Keefe",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "3ad7fe87-74f9-4be7-955b-a61b7ef6c8c1",
+            "name": "Sports Equipment",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e3d17860-2706-4156-9889-2e6d8290763e",
+        "product_category_id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+        "name": "Exquisite Utensil",
+        "price": 1050.98,
+        "image": "https://images.unsplash.com/photo-1596468138838-0f34c2d0773b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwyMHx8UGFpbnRpbmd8ZW58MHwwfHx8MTY5NzM2NDI2Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Dolor omnis et natus itaque rem. Ut dolores et consectetur reprehenderit qui beatae. Maiores consequuntur quibusdam sit nihil fugit qui dolore iste.",
+        "manufacturer": "O'Reilly-Satterfield",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "5e3060e0-a5e7-4dbd-b644-e3f3901ad5a8",
+            "name": "Automotive Parts",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "b2ce55fb-b254-4b43-aad0-ae330632a690",
+        "product_category_id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+        "name": "Exceptional Mechanism",
+        "price": 878.27,
+        "image": "https://images.unsplash.com/photo-1542908945-2d06f969cc61?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw5fHxDYW1lcmF8ZW58MHwwfHx8MTY5NzM2NDI0Nnww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Error aspernatur officiis necessitatibus eligendi enim debitis. Sed dolor dolorem magnam voluptatem totam neque. Corrupti soluta error possimus aspernatur ut ea voluptatem amet.",
+        "manufacturer": "Hodkiewicz-Steuber",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "7c2bf15d-b834-46ea-94f6-0a349e258d1f",
+            "name": "Pet Supplies",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "8962ab56-a911-4c06-ba47-0f25cae1fe48",
+        "product_category_id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+        "name": "Splendid Appliance",
+        "price": 785.55,
+        "image": "https://images.unsplash.com/photo-1442512595331-e89e73853f31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw3fHxDb2ZmZWV8ZW58MHwwfHx8MTY5NzM2NDI2N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Labore voluptas eos sint architecto. Dolores quidem ut voluptas adipisci unde. Voluptatum nisi non pariatur vel. Aut itaque facere est deserunt laborum quia nam.",
+        "manufacturer": "Gleason-Roberts",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "8a927012-91e2-4f51-8b65-da3eb9029cd4",
+            "name": "Beauty Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "e05373b5-0faa-4cc3-bbb4-4c43fce17d11",
+        "product_category_id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+        "name": "Outstanding Appliance",
+        "price": 757.74,
+        "image": "https://images.unsplash.com/photo-1510563800743-aed236490d08?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8Q2FuZGxlc3xlbnwwfDB8fHwxNjk3MzY0MjYyfDA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Molestiae eaque esse est quasi illum. Fugit est exercitationem natus sed id omnis. Quos et id velit ut eum aliquid quidem aliquam.",
+        "manufacturer": "Brown-Ledner",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "d031bd75-0906-47b2-811a-40b58bb9a0a8",
+            "name": "Jewelry",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1b71bb67-d54b-4ab7-b6b9-84e8d242b6ae",
+        "product_category_id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+        "name": "Ultra Whatsit",
+        "price": 1101.25,
+        "image": "https://images.unsplash.com/photo-1597183739841-5ca26ab0a604?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHw0fHxTcGVha2VyfGVufDB8MHx8fDE2OTczNjQyNTF8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Soluta et reprehenderit harum ex exercitationem. Nisi inventore dolores dignissimos. Nemo voluptatem aspernatur sint. Alias possimus quos qui.",
+        "manufacturer": "Kovacek LLC",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "dc1fc001-5a25-4c2c-936b-72b1865f1965",
+            "name": "Toys",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "1a04ec52-e30b-4ba2-8a01-8fb22d14cc6b",
+        "product_category_id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+        "name": "Fantastic Contraption",
+        "price": 354.77,
+        "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxOHx8T2ZmaWNlfGVufDB8MHx8fDE2OTczNjQyNzJ8MA&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Voluptas atque nam commodi quasi tempora. Eligendi sapiente rerum beatae qui dicta repudiandae. Beatae dolores sequi quo dolor quae ut dignissimos. Est asperiores repudiandae est.",
+        "manufacturer": "Hudson Group",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "1b43132a-e746-4588-97ad-29e40ec5e37c",
+            "name": "Clothing",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    },
+    {
+        "id": "55c44102-8a91-4720-bc3b-bbef582f47ec",
+        "product_category_id": "53a0ff81-1234-4092-863d-772c7becad82",
+        "name": "Unbelievable Contraption",
+        "price": 162.41,
+        "image": "https://images.unsplash.com/photo-1586864387789-628af9feed72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w0OTE2MTF8MHwxfHNlYXJjaHwxMXx8VG9vbHN8ZW58MHwwfHx8MTY5NzM2NDI1NHww&ixlib=rb-4.0.3&q=80&w=1080",
+        "description": "Est debitis neque dolores eum consequuntur ut voluptatum explicabo. Et odit blanditiis commodi tempore. Veniam deserunt tenetur enim hic.",
+        "manufacturer": "West, McGlynn and Rowe",
+        "created_at": "Sun, 10/15/2023",
+        "updated_at": "Sun, 10/15/2023",
+        "product_category": {
+            "id": "53a0ff81-1234-4092-863d-772c7becad82",
+            "name": "Baby Products",
+            "created_at": "Sun, 10/15/2023",
+            "updated_at": "Sun, 10/15/2023"
+        }
+    }
+]
