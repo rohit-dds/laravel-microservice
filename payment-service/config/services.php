@@ -34,5 +34,19 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'microservices'=>[
+        'auth' => env('AUTH_SERVICE_URL'),
+        'product' => env('PRODUCT_SERVICE_URL'),
+        'order' => env('ORDER_SERVICE_URL'),
+        'inventory' => env('INVENTORY_SERVICE_URL'),
+        'payment' => env('PAYMENT_SERVICE_URL'),
+    ],
+    'endpoints'=>[
+        'order_endpoint'=>env('ORDER_SERVICE_API_ENDPOINT'),
+        'payment_endpoint'=>env('PAYMENT_SERVICE_API_ENDPOINT'),
+        'inventory_endpoint'=>env('INVENTORY_SERVICE_API_ENDPOINT'),
+        'product_endpoint'=>env('PRODUCT_SERVICE_API_ENDPOINT'),
+        'auth_endpoint'=>env('AUTH_SERVICE_API_ENDPOINT'),
+    ],
 
 ];
